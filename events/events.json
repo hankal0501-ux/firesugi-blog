@@ -28,8 +28,56 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-11-29 03:28:49",
+  "last_updated": "2026-11-30 03:56:43",
   "coffee": [
+    {
+      "source_site": "국제신문",
+      "title": "민주노총, `투표 참여하면 커피쿠폰 지급` 2개 지부 표 무효처리",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOEpwdmFQQ001elJUZ1hpVXZZZzlqWVZHUjlMeTZPaDFNQWNRdDVKUW1jRElLUTF6Ql9BVWotR2M3WTFDazNYV1lsR1FpbC01alJoRjRVdjR6ZjUxMmMwRE5JMEozQ3BQTzJIdHJ0WllaNDJ2T1R4VjdfcVcxTDFpLWNXN3gxS0I5dkkwbXF3?oc=5",
+      "created_at": "2026-11-28 05:25:00"
+    },
+    {
+      "source_site": "네이트뷰",
+      "title": "스타벅스 이벤트 베이커리 키티 겨울 한정 프로모션",
+      "category": "커피",
+      "region": "국내",
+      "brand": "스타벅스",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FNTc5ZkxVYWtwMjNqTnhUWU9uVFNuNE90elBFV1RRRks1dzZNOXhlaG1hZnVMRC1zc2d5OE02dXNNQm1ramFaNEdjX0RDV3d3aGw00gFYQVVfeXFMTi16bGxmUW9Uc1R5SmRpank3SmJLN0lwNmpxNlhEaWpnajVhX3pMMXMtQml1S3FaME1SSjVSVzFFT3VIdUlrV1RNUHJBVlNwVEhuWXd0MDBtZg?oc=5",
+      "created_at": "2026-11-29 06:06:00"
+    },
+    {
+      "source_site": "소비자가 만드는 신문",
+      "title": "이디야커피, 12월부터 멤버십 혜택 개편…푸드 할인쿠폰 신설",
+      "category": "커피",
+      "region": "국내",
+      "brand": "이디야",
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcnhrNDAyalU5bnBrWUNzTF9DZzZlc3h3M0JjX0Vib1p1d0dZZ09lWnVaUEo3WUlBNWNWMlBOLTQ0ZjB2VV9IZkNicmRMWVFtWHpUY244aDJaRUg4S2twTk10N21nTDNab0xnd0dhNFdVMlk?oc=5",
+      "created_at": "2026-11-29 21:10:00"
+    },
+    {
+      "source_site": "한국경제",
+      "title": "50명 한정 NCT 팬사인회…메가커피 프리퀀시 이벤트",
+      "category": "커피",
+      "region": "국내",
+      "brand": "메가커피",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12N09kbFI3VHNmYjE4d2hxZE8teld3WkQ0MFc4Q2FwNnRLQXQtWmdPRXhyemJTcEczYnJYWVJ5ek9MM3FTOHJmbjJSdWFFakdQeEhHOWc0bUhHdw?oc=5",
+      "created_at": "2026-11-13 08:00:00"
+    },
     {
       "source_site": "한겨레",
       "title": "민주노총, ‘특정후보 투표 독려·커피쿠폰 약속’ 2개 지부 표 무효 처리",
@@ -341,57 +389,35 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wRDh0ak02VkxKa1ZXNzRaeXFvVkxmNklDWjloLS1Mb1RxdDhWZEdhTVVWS1dhUFp2TEd4Ujk4NnN4VE5PbXh3UUNkTDM1bElZME9OZ2RmU2xHc08yUlItMTFFNm1CV1JRVVNWNVBYQ0xBZw?oc=5",
       "created_at": "2026-11-18 15:23:10"
-    },
-    {
-      "source_site": "스포츠서울",
-      "title": "임직원 선물도 스타벅스…비즈몰서 카드 최대 5% 추가 증정",
-      "category": "커피",
-      "region": "국내",
-      "brand": "스타벅스",
-      "prize": null,
-      "prize_class": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYQkMtazZJOGlDaTRScDFFTlVnMDZuaHphTV9pTlYyTVhpZnpKMzBfcER4VkZOUU5FRzRSeTZrLWhtVHlNMUxUbm91YU1oTkExYURveXVfNk0?oc=5",
-      "created_at": "2026-11-18 06:57:40"
-    },
-    {
-      "source_site": "푸드투데이",
-      "title": "더벤티, 20일 '더벤티데이' 할인…신규 회원 아메리카노 무료",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "아메리카노",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtME5acnZUUjY2TVNFbmRoWVkyNjgwU3BjSTlzMnNTbUg0Q3hqZFFTT1FDRm9Jd2hHN3BJMmMxREtTNkduZVAwaWM2YjI3RzZFMTA4c292OWdoSlpNRWVMQmRWS0dTQQ?oc=5",
-      "created_at": "2026-11-18 00:50:56"
-    },
-    {
-      "source_site": "금강일보",
-      "title": "메가커피, 스티커 7개 모으면 NCT 127 만난다… 팬사인회 응모 방법은?",
-      "category": "커피",
-      "region": "국내",
-      "brand": "메가커피",
-      "prize": null,
-      "prize_class": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJeU9MeFBWN3NUQXdwaHNiRmlDcHFsWTZ4NFlrSFE0bmVwYzRIcHFJMHJEVWdrcG5CdkxsRWR3VFlYYk5aZmFmaU1xaUk1WURRa0QtUTVTUnNYbE84RHlJTHBhUUNfUXI5?oc=5",
-      "created_at": "2026-11-17 17:10:00"
-    },
-    {
-      "source_site": "신아일보",
-      "title": "배민클럽 회원이라면…백억커피, 전용 메뉴 주문 시 아메리카노 무료",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "아메리카노",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8td0dkMlU3d213LTdUeWYtNHQ5WnR3TGxQSUEtNFZYcEt4ZEMxQzFrTmNPTU9zSHc2Q1ppMEFFUmpWTGwxdDc3MWQtTklaQnR5aUlCTXZMTVN6OERRRkM4MVhEQXlSZlJMbEdQT01tTm0?oc=5",
-      "created_at": "2026-11-16 00:10:00"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
+      "detail": "부령 · 공고 2026-235",
+      "action": "입법예고",
+      "status": "진행",
+      "period": "의견제출 ~2026-12-07",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89714",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-30 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "전기저장시설의 화재안전기술기준(NFTC 607) 일부개정안 행정예고",
+      "detail": "고시 · 공고 2026-61",
+      "action": "행정예고",
+      "status": "진행",
+      "period": "의견제출 ~2026-12-10",
+      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47810?announceType=TYPE6&mappingAdmRulSeq=2000000333246",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-30 09:00:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "소방시설 설치 및 관리에 관한 법률 시행령 일부개정령안 입법예고",
@@ -727,24 +753,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcTJjWG13RzFZZFp5ZjltY2tabkExdWZuNXVpT3lscEFfV3hhUTQzYUFYSlAxMExmRU5KZXotUWxJaTNBbUowM3F2VEtJdzNuUmRKWnJrd1RHV2R3MmZnSDloN2hJcEktay1PWk9uQk5OMHNpX3ZQcUduMXlrQWVrd195M25xR25UMTRaak1rY0hjYUlQMy1HZ2R1eWFSeWdiMFJEU1pWcXUtY1FfTmRFaXFmcnFBNmZROWRablc0RWlrOEhqQk1oMmdCNTY?oc=5",
       "site": "gnews_FPN-소방방재신문",
       "created_at": "2026-10-01 09:11:04"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "(보도자료) 화재예방법과 소방시설법 하위법령 제·개정안 입법예고",
-      "detail": "서울Pn",
-      "action": "입법예고",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTRzaXNYUXBjNEY2RnZFYW1WZFpBOU5NeTBlaE5hY0t6RTk1U1NESl8yUVppUlQ1ZnVVTVdTazlvUDF2a3VSWUcxTEdVSU1GQndCUTJCNDVGenktd1ROdHVvNS1FV09oVGJTVnlNN3g0VFk3Sm4wZkhLN3MwTUVBT0JWcWFKR21aakExSQ?oc=5",
-      "site": "gnews_서울Pn",
-      "created_at": "2026-10-10 19:55:32"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "국민 목소리 담은 화재안전기술기준, 개정 마무리 단계 접어들어",
-      "detail": "뉴스데일리",
-      "action": "개정",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdnoyNEpWclJHcFFWNGNvVk5qZjE3T1RWa0pJUDdJcVdyUWplendCdlMzVjBHM3B5QUpwZTdDSEYwSXQtcm9yWlhNLUVvQWFvaUp4MlA4U0tGZlRnVEpNT2RWODJCbjdSb25v?oc=5",
-      "site": "gnews_뉴스데일리",
-      "created_at": "2026-08-26 00:27:27"
     }
   ]
 }

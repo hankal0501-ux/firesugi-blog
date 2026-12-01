@@ -28,8 +28,68 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-11-30 03:56:43",
+  "last_updated": "2026-12-01 11:29:04",
   "coffee": [
+    {
+      "source_site": "시민행정신문",
+      "title": "동대문구, 에코마일리지 연말 가입 이벤트…선착순 80명에 커피쿠폰",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40ZjF6a3Q5VE0wWHNxWjl4ZkNhYTZEMzlpN1FibU51cHVTemZZNGZfSjJrN0tBQ0JCcGlqXzhtcVk1V3FYaWFDYWthWm90Si1FRXZoS2w0cXVXZnpEWF81TzhCc29tRExaRHNCa1p3?oc=5",
+      "created_at": "2026-12-01 08:50:59"
+    },
+    {
+      "source_site": "Korea IT Times",
+      "title": "신한은행, SOL트래블 체크카드 연말 이벤트 진행… 포인트·커피 쿠폰 증정",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "커피 쿠폰",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VTFFwZFdhdUpwcHpKdUlOQThRTXlKNXliSmt2b3A1YVN0WkdpZzNrSEpSTk1ObWpkdFRmX2gxblZWMFBLV2lFMFc5Nkg2UFI5RF8tUXBBRGt4UnF1YlQ1MGF5NXQ5eVJpS21LT3VrNA?oc=5",
+      "created_at": "2026-12-01 01:02:50"
+    },
+    {
+      "source_site": "금강일보",
+      "title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
+      "category": "커피",
+      "region": "국내",
+      "brand": "스타벅스",
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zOVdRQ0k4YWQ0LXZKaW5yN2VRNXRidkhGOFM5ZGk1X2ktR3pEeVNwVnhURWlHQVF3aEZoZGE4SGdaZW5zRkhLOS05SDE4VU5UV3MzTnI0cV83X1VicTduZXFsRVdSZGpUekE?oc=5",
+      "created_at": "2026-12-01 10:20:33"
+    },
+    {
+      "source_site": "BBS불교방송",
+      "title": "더벤티, 20일 말차라떼·유자애플티 할인…신규 가입 회원은 아메리카노 무료",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "라떼",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PWWpDWHNhbU5HYnV1OHFZeXZLNTRaVDAyWENJd0xVanJySGNRbmxkVi14YmRYcERLRDRYZ3NPcXZDZlF3RjQ3RVg4RVdEWFIwcENDZGFKT0dlNGtVazhBUk5XSS1rUmd2elRV?oc=5",
+      "created_at": "2026-11-18 08:21:33"
+    },
+    {
+      "source_site": "신아일보",
+      "title": "배민클럽 회원이라면…백억커피, 전용 메뉴 주문 시 아메리카노 무료",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "아메리카노",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8td0dkMlU3d213LTdUeWYtNHQ5WnR3TGxQSUEtNFZYcEt4ZEMxQzFrTmNPTU9zSHc2Q1ppMEFFUmpWTGwxdDc3MWQtTklaQnR5aUlCTXZMTVN6OERRRkM4MVhEQXlSZlJMbEdQT01tTm0?oc=5",
+      "created_at": "2026-11-16 08:00:00"
+    },
     {
       "source_site": "국제신문",
       "title": "민주노총, `투표 참여하면 커피쿠폰 지급` 2개 지부 표 무효처리",
@@ -329,66 +389,6 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYY1dSWnZvck54d1A1OFYtNGEzQlM4eDU5U3YycHBKOGk0MUQyd2dHQmwwb1FIVEV5cHp6bkhvNDNCX1doemxEM05uX2ZyRnJvQVEyOFdRVFNKbmtacmhLZmZSc1hlRGw0NDdsZjlR?oc=5",
       "created_at": "2026-11-18 05:49:19"
-    },
-    {
-      "source_site": "애드뉴스인천",
-      "title": "인천시, 미세먼지 걷기 챌린지…1천명에 커피 쿠폰",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GMFV0dHFwWXFaQ0ZVdUk1d0tyLVRnSXlEMXB1RHAtTUZTYXI1cTFRakpKX1ktVDVOLU1VV3VEdmQyRmRpbG9CSmcwZlNNLVg3d2NhelN1WHdfdkFIYXNOR2RJWnl4N3FHY3lV?oc=5",
-      "created_at": "2026-11-18 02:13:00"
-    },
-    {
-      "source_site": "프레시안",
-      "title": "인천시, 걷기 챌린지로 미세먼지 줄이기…시민 1000명에 커피 쿠폰",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tNDlVNlNxQUNDOHpteDhza0Z5R28yWVF5dGF3TTVlcmJkUk1jUnZVb1lNN2w1SFJITjhPSkx3czJYMV83TVFYN2o2cWtnZFlkY3ZZOVJXWUxOU0hxNy1vcWFXSjkzbHY5N3hR?oc=5",
-      "created_at": "2026-11-18 00:59:00"
-    },
-    {
-      "source_site": "메트로신문",
-      "title": "인천시, '걷고 줄이고' 챌린지 22일 개막...14만 보 걷고 경보 문자 가입하면 ‘커피 쿠폰’ 제공",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kWkpOODJkRk1mVEhCVWxRUS1SLVY1S1RrRTdjdHFvN0FsbEhfZGtfUkk5X3dRZE5pWkhRaXVrMkhYUVlfY09jenB0dnl4UUVQODJnT1NxREZ5ZGMtYmxnMg?oc=5",
-      "created_at": "2026-11-18 00:49:14"
-    },
-    {
-      "source_site": "중앙이코노미뉴스",
-      "title": "NH농협생명, 앱서 '돌잡이' 응모하면 상품권·커피 쿠폰",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zYlZ6cUxWcnVtam81d09DWjg4cmRMY2NlRTF2WkZGM1RDTHBqTFZsVU91cnZxR1I2X2J3Qlh2OEhfc3oxcFBCcnVkeGgyQktoZU52S28xNG52ei1wNExsdzl1WjdweVVaZ1l5enMycUx5dw?oc=5",
-      "created_at": "2026-11-17 23:45:03"
-    },
-    {
-      "source_site": "웹이코노미",
-      "title": "[스타벅스] 연말 기업 선물 혜택 확대·헬로키티 협업…독립유공자 후손 1억 원 지원·비즈몰 카드 구매액 최대 5% 추가 증정…크리스마스 상품·홀케이크 예약 판매",
-      "category": "커피",
-      "region": "국내",
-      "brand": "스타벅스",
-      "prize": null,
-      "prize_class": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wRDh0ak02VkxKa1ZXNzRaeXFvVkxmNklDWjloLS1Mb1RxdDhWZEdhTVVWS1dhUFp2TEd4Ujk4NnN4VE5PbXh3UUNkTDM1bElZME9OZ2RmU2xHc08yUlItMTFFNm1CV1JRVVNWNVBYQ0xBZw?oc=5",
-      "created_at": "2026-11-18 15:23:10"
     }
   ],
   "firelaw": [

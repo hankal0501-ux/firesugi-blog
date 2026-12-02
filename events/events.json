@@ -28,8 +28,32 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-01 11:29:04",
+  "last_updated": "2026-12-02 17:59:41",
   "coffee": [
+    {
+      "source_site": "미디어이슈",
+      "title": "성동구, 10만 원 이상 기부자 60명에 커피 쿠폰 추첨",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "커피 쿠폰",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12WGZld1hDeFlJQmQ2WFJLa3o3bXJWVnJuZWszbEZOTFN4UVcxbUlVRDlWQklIdThlS2t5cHMwa0oyNEw4b1lIeg?oc=5",
+      "created_at": "2026-12-01 23:48:00"
+    },
+    {
+      "source_site": "금강일보",
+      "title": "메가커피, 스티커 7개 모으면 NCT 127 만난다… 팬사인회 응모 방법은?",
+      "category": "커피",
+      "region": "국내",
+      "brand": "메가커피",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJeU9MeFBWN3NUQXdwaHNiRmlDcHFsWTZ4NFlrSFE0bmVwYzRIcHFJMHJEVWdrcG5CdkxsRWR3VFlYYk5aZmFmaU1xaUk1WURRa0QtUTVTUnNYbE84RHlJTHBhUUNfUXI5?oc=5",
+      "created_at": "2026-11-17 17:10:00"
+    },
     {
       "source_site": "시민행정신문",
       "title": "동대문구, 에코마일리지 연말 가입 이벤트…선착순 80명에 커피쿠폰",
@@ -173,18 +197,6 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hNHo2NFZvWGtDN1lVV0NySFM2RlNMY2FHdFF3TlVpaUlnOG02NEU0b2pVMWw2NnQxc0stbV9CcXhfR1FKNDNLVzJMRXdDVUhR?oc=5",
       "created_at": "2026-11-03 08:00:00"
-    },
-    {
-      "source_site": "이투뉴스",
-      "title": "백억커피, 배민클럽 아메리카노 무료 증정 프로모션 진행",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "아메리카노",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WUWtPQkloMmpsNlQ0LTZGU1FWS29FcUk4UnZ5SUVRR1FWQ1FOSURlU0xTeTFNQzJqR3gtQ2gwN280Q28yeHNvcEk1eUE3ZkxCYUcwTHVIUGNvYW9OZ2tVUlVhY185LVnSAWtBVV95cUxNQXhjcmlIbkZXbENvUVhibVZSUDJZejNzcnNqOFl1VEQ1YXB6QXV1al9YdjFsMU1VeTFwdHlmX1VnaVVNZ19rc2hOQXhMT3R2dlFSZ240SE5zdFNwajB4eFB2MkZHeThuX0lKMA?oc=5",
-      "created_at": "2026-11-02 08:00:00"
     },
     {
       "source_site": "OhmyNews",
@@ -377,18 +389,6 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRWEoxWWRkREFfMUhDMVlYUlBEMUtHOVpWVzBSRjBiRXZpdFJWTzFoVHBSTmsxRERJbTJMY0doSlNwcmpTT3d3OFBROC1kYnFqMDdhcy1kOVotcXNkejNpOHJFQ1dkbWl2MFExaVVSMA?oc=5",
       "created_at": "2026-11-17 08:53:00"
-    },
-    {
-      "source_site": "뉴스타운",
-      "title": "인천시, ‘걷고 줄이고’ 캠페인…참여자 1,000명에 커피 쿠폰",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYY1dSWnZvck54d1A1OFYtNGEzQlM4eDU5U3YycHBKOGk0MUQyd2dHQmwwb1FIVEV5cHp6bkhvNDNCX1doemxEM05uX2ZyRnJvQVEyOFdRVFNKbmtacmhLZmZSc1hlRGw0NDdsZjlR?oc=5",
-      "created_at": "2026-11-18 05:49:19"
     }
   ],
   "firelaw": [

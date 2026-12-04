@@ -37,8 +37,20 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-03 21:58:39",
+  "last_updated": "2026-12-04 11:26:00",
   "coffee": [
+    {
+      "source_site": "한국사회복지저널",
+      "title": "청주시, 일상 속 친환경 습관 공유 캠페인…추첨 통해 커피 쿠폰 증정",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "커피 쿠폰",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIdVhtMlBfcWlpWUVfc0FyNjdPcHlrd2FoQ2VOck8tNWxTSm5JZ0hoZ1cyUFlIcmhkX1NNV2xsc2ZFYzRzU296SGtRZXJrNUhTaVVfY2ItWWNmRm1HbkJybURORlY5d3NqRHdJ?oc=5",
+      "created_at": "2026-12-04 09:21:54"
+    },
     {
       "source_site": "약업닷컴",
       "title": "인천시약, 병원약사회원 224명에 커피 쿠폰 발송",
@@ -386,21 +398,18 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jT3M1RzBzUk9RZkpEQlJiWDVQWVIyRnRPVXhULV83ZG9ubWV5ZmlXUXZacktyUUJVbHhrazRVbWxjbEhJYlBMMEs1OXNLdnVTNHdaRzMzTjlnTFZ1ZUZkd0dsZjNiU3MtM0VBVFBCOEI?oc=5",
       "created_at": "2026-11-23 02:10:00"
-    },
-    {
-      "source_site": "아이러브PC방",
-      "title": "케이뱅크, 개인사업자 연말 프로모션… 달력·커피쿠폰 증정",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": null,
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRWEoxWWRkREFfMUhDMVlYUlBEMUtHOVpWVzBSRjBiRXZpdFJWTzFoVHBSTmsxRERJbTJMY0doSlNwcmpTT3d3OFBROC1kYnFqMDdhcy1kOVotcXNkejNpOHJFQ1dkbWl2MFExaVVSMA?oc=5",
-      "created_at": "2026-11-17 08:53:00"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "창녕소방서, 화재예방법ㆍ소방시설법 분법 개정 사항 안내:FPN Daily - FPN-소방방재신문",
+      "detail": "FPN-소방방재신문",
+      "action": "개정",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNG1qZGpXTnVYSGIxSi04c3pmdnpBMWFmSXotYXdKOHUzZ3FkYVA5ZVZZVTFPY2k0QzdZUlZhS3puWGdBZ2p1dTVEOE1rRFJKSFR5Ym5XSEE1eG5GZmZqSm1xOC1DVFAtXzBKSExwQ1plekdMbkRUcHJidDJvWE5UN0dUdXB4bXJWcmZCMjVadkM0QlFBMjhMNElMRFVRUVJxaVBERXlzNE5XOFNBalRmSV9DTHJpWDhVdWNKZmdvV3o0TUJRRC1oNllObERnTTdFa0E?oc=5",
+      "site": "gnews_FPN-소방방재신문",
+      "created_at": "2026-12-03 00:28:38"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "소방청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
@@ -753,15 +762,6 @@
       "source_site": "소방청",
       "official": true,
       "created_at": "2026-10-12 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "점검인력 배치 확인서 제출 기간 단축… ‘소방시설법 시행규칙’ 개정 추진:FPN Daily - FPN-소방방재신문",
-      "detail": "FPN-소방방재신문",
-      "action": "개정",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcTJjWG13RzFZZFp5ZjltY2tabkExdWZuNXVpT3lscEFfV3hhUTQzYUFYSlAxMExmRU5KZXotUWxJaTNBbUowM3F2VEtJdzNuUmRKWnJrd1RHV2R3MmZnSDloN2hJcEktay1PWk9uQk5OMHNpX3ZQcUduMXlrQWVrd195M25xR25UMTRaak1rY0hjYUlQMy1HZ2R1eWFSeWdiMFJEU1pWcXUtY1FfTmRFaXFmcnFBNmZROWRablc0RWlrOEhqQk1oMmdCNTY?oc=5",
-      "site": "gnews_FPN-소방방재신문",
-      "created_at": "2026-10-01 09:11:04"
     }
   ]
 }

@@ -37,8 +37,32 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-05 04:03:45",
+  "last_updated": "2026-12-06 03:41:27",
   "coffee": [
+    {
+      "source_site": "거제타임즈",
+      "title": "에너지 아끼는 탄소중립포인트 가입하면 커피쿠폰…거제 선착순 200명",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2aWtIcTZ1UnVwRnd5dE1MN01PM1IwQlEwZjdMNkUzemVfcEM2Q3F5N1QzQ05zeFZpRnZ4TklocDV5R3RReWJnODZhMUtfenJMWU5hZGFzazNlb2RJN1BCYk54d19ncGxuSGNzcVJscw?oc=5",
+      "created_at": "2026-11-30 08:00:00"
+    },
+    {
+      "source_site": "머니투데이",
+      "title": "\"커피 사면 공짜인데 2만원?\"…스벅 헬로키티컵에 줄서기 대행까지",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pbUR2MjZiWWxNeUJqSHJTX2IzaVctRWlfRWtRYm1YZHF5R0FFRVlieEx5aGpCOWdMUW5RRlhRdVBLa0lWWVRpNElpWGt3NHZ2VHRHQzZiUnVjMTNNWkx1eWtXUXZzMTVSN0HSAW9BVV95cUxNRkdfa184dW5vdUpGRElCQ0hLMVBUZjdOSHM2WlcwdTNMN2lCenFXN1lZTUpReUxxeE1oM1ExOEJzLXVPRTNwUkhHTzN0bnV1UkMwejkyNXRmOGdhWFNmZ2hYYl8wM0dhX2V4amJiUVk?oc=5",
+      "created_at": "2026-12-05 04:20:06"
+    },
     {
       "source_site": "한국사회복지저널",
       "title": "청주시, 일상 속 친환경 습관 공유 캠페인…추첨 통해 커피 쿠폰 증정",
@@ -374,33 +398,18 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tWTBNcHNvRUFiMWNBX2FPSnVGZkRZYWE5dWRaSlVGRlhXQlRUbm9VejBCVWpFNHJTVURYQ09qdlZJUm9CSXJkNHVHdE8yX28ybXJfSHhCVlY1WDlLN0VNOF91dWVyQkdXS1NIakpiNy0?oc=5",
       "created_at": "2026-11-18 05:49:57"
-    },
-    {
-      "source_site": "비즈니스포스트",
-      "title": "스타벅스 기업·단체 고객 연말 선물 행사, 카드 금액 추가 증정 및 굿즈 할인",
-      "category": "커피",
-      "region": "국내",
-      "brand": "스타벅스",
-      "prize": null,
-      "prize_class": "goods",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oY211TlJxYXktWjdPYVcwRUh5NW4zbW9Cd2NCdkUtZkdSLUQxSjBDVFVrZTYtYzdTQzF0OHo4SkFhZ3pOU2RNN1QwUFEwR1JQMnBkcjlRWlByZmlrTDVNWVZYVVZ5TWdFb1VPSV9EUFljOTQ?oc=5",
-      "created_at": "2026-11-18 02:17:45"
-    },
-    {
-      "source_site": "신아일보",
-      "title": "백억커피, LG유플러스 멤버십 제휴…아메리카노·팝콘 무료 제공",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "아메리카노",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jT3M1RzBzUk9RZkpEQlJiWDVQWVIyRnRPVXhULV83ZG9ubWV5ZmlXUXZacktyUUJVbHhrazRVbWxjbEhJYlBMMEs1OXNLdnVTNHdaRzMzTjlnTFZ1ZUZkd0dsZjNiU3MtM0VBVFBCOEI?oc=5",
-      "created_at": "2026-11-23 02:10:00"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "“ESS시설 소방대상물로 분류한다”… 관련법 개정안 입법예고:FPN Daily - FPN-소방방재신문",
+      "detail": "FPN-소방방재신문",
+      "action": "입법예고",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFhTczJZdTI0Um8yelpWYkZpemp4SFBfT25kbkNld3ZZZzdiZWlabENGR0RHOU1oX2xRX3o0a1pka2hxN0ZfQ2h5d2otTi00LUUyT2dhX0E2c2ZtWUVKRE05RXg2cDI0dkY5WFU2NFZEYWhEZGtKWGFRd1B5eldEZnYwdDlxNXlxbkk3SnNRYXVVMGtKTVpEZWFmdjdlTUJ2aHF1QllaZnluNkJzZlpzd015ZTB1MFZma3YyMURxRW1xdkhYNmdvNzdhMzNZWlp5a1E?oc=5",
+      "site": "gnews_FPN-소방방재신문",
+      "created_at": "2026-12-04 00:41:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "창녕소방서, 화재예방법ㆍ소방시설법 분법 개정 사항 안내:FPN Daily - FPN-소방방재신문",
@@ -749,19 +758,6 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aaDdQYzk4Z0VDVDhGeG1DakJidGJQZkoxRlljNGRoZXBCY05pVlJSVWt2ZXBNUEJWWmhHYlF1Z0xjV0pL?oc=5",
       "site": "gnews_소방방재신문",
       "created_at": "2026-10-21 12:33:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "화재의 예방 및 안전관리에 관한 법률 시행령 일부개정령안 입법예고",
-      "detail": "대통령령 · 공고 2026-199",
-      "action": "입법예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-11-23",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88966",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-10-12 09:00:00"
     }
   ]
 }

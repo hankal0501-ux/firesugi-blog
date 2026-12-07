@@ -37,8 +37,20 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-06 03:41:27",
+  "last_updated": "2026-12-07 03:59:45",
   "coffee": [
+    {
+      "source_site": "신아일보",
+      "title": "백억커피, LG유플러스 멤버십 제휴…아메리카노·팝콘 무료 제공",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "아메리카노",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jT3M1RzBzUk9RZkpEQlJiWDVQWVIyRnRPVXhULV83ZG9ubWV5ZmlXUXZacktyUUJVbHhrazRVbWxjbEhJYlBMMEs1OXNLdnVTNHdaRzMzTjlnTFZ1ZUZkd0dsZjNiU3MtM0VBVFBCOEI?oc=5",
+      "created_at": "2026-11-23 08:00:00"
+    },
     {
       "source_site": "거제타임즈",
       "title": "에너지 아끼는 탄소중립포인트 가입하면 커피쿠폰…거제 선착순 200명",
@@ -386,21 +398,22 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoNnNDVm1vWEczOEZfYlFwZmRUN09TZFJDVlBSbUtBRWFKNjQ3UUlKaW00dkEwS012UUJXMmFIT3lwX21PTEgwczJ5QWlMN29MWmtjVzh3dVBCMXl0MFZXcldHTHpPQUJSNTJSelQ1aWF6WlHSAXdBVV95cUxPZ3VGeGJtcWluN3NWM09nTmxPQkdTOEdBVmtEVzd6STJVbmtjdm5iNlY5Ny1uRENjR3NGNXR2WVkxeTVZNFgwZEZ4MDg3SDZxMVRwRzc1emhOQmdwbXJmS2FMdXlfeHhJeXRicjlvQndUU1hWY2hMSQ?oc=5",
       "created_at": "2026-11-18 06:12:53"
-    },
-    {
-      "source_site": "시장경제신문",
-      "title": "스타벅스, 법인 선물 구매 문턱 낮춘다... 카드 증정률 최대 5%",
-      "category": "커피",
-      "region": "국내",
-      "brand": "스타벅스",
-      "prize": null,
-      "prize_class": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tWTBNcHNvRUFiMWNBX2FPSnVGZkRZYWE5dWRaSlVGRlhXQlRUbm9VejBCVWpFNHJTVURYQ09qdlZJUm9CSXJkNHVHdE8yX28ybXJfSHhCVlY1WDlLN0VNOF91dWVyQkdXS1NIakpiNy0?oc=5",
-      "created_at": "2026-11-18 05:49:57"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "화재의 예방 및 안전관리에 관한 법률 시행령 일부개정령안 입법예고",
+      "detail": "대통령령 · 공고 2026-199",
+      "action": "입법예고",
+      "status": null,
+      "period": "의견제출 ~2026-11-23",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88966",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-10-12 09:00:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "“ESS시설 소방대상물로 분류한다”… 관련법 개정안 입법예고:FPN Daily - FPN-소방방재신문",
@@ -749,15 +762,6 @@
       "source_site": "소방청",
       "official": true,
       "created_at": "2026-10-30 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "“입법 예고까지 했는데”… 소방공사 대금 지급보증서 제출 의무화 ‘물거품’",
-      "detail": "소방방재신문",
-      "action": "입법예고",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5aaDdQYzk4Z0VDVDhGeG1DakJidGJQZkoxRlljNGRoZXBCY05pVlJSVWt2ZXBNUEJWWmhHYlF1Z0xjV0pL?oc=5",
-      "site": "gnews_소방방재신문",
-      "created_at": "2026-10-21 12:33:00"
     }
   ]
 }

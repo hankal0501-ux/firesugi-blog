@@ -37,8 +37,32 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-08 08:00:43",
+  "last_updated": "2026-12-09 07:27:43",
   "coffee": [
+    {
+      "source_site": "미주중앙일보",
+      "title": "스타벅스 커피 30년간 매일 무료…8일부터 경품 행사 시작",
+      "category": "커피",
+      "region": "국내",
+      "brand": "스타벅스",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FZWRMWFVjM2dwZWxpeDdtUG9KWVB2OTNDY21ZakZZc2FTR3g2WFNfcDJmQUxFb3lBVnJFUWcxOEctMlp1amNmX0xuSDhlcndlcGdLMFk4R0xUX282TUFINENR?oc=5",
+      "created_at": "2026-12-08 00:17:00"
+    },
+    {
+      "source_site": "ER 이코노믹리뷰",
+      "title": "“당신의 OTT 취향은?” 설문 이벤트…MOA 프리미엄 이용권·아메리카노 쿠폰",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "아메리카노",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWXFpX2lDQXZ0VERBLXhEcDJ1NXBCMTJQLUlOZFR4OFBIbjJLbTdsdDNJd19ZN1FIYW5mMjVmQTRjV2FOVXN6d2VwQmtxOGZCZHllTVFWdzgyQjZlV2FYVG5RVndyQlpZSVgtWQ?oc=5",
+      "created_at": "2026-12-08 11:34:00"
+    },
     {
       "source_site": "뉴스후플러스",
       "title": "[짧은생각] 메가커피 쿠폰 수수료 8.4%, 본사는 얼마를 부담하나",
@@ -374,33 +398,27 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wN25EWW04ZWJEeTc4ODBPTUpfUDg4VVNlM1ZyYXA1dkVxVmZZNFFSWHBRQ3V1XzdjVEhvdERyVzRFaUNuVHpHTHBKYmt3d0s4UUh0S1NxNmNkUEZDQ1plYTd6dWs4cEc1?oc=5",
       "created_at": "2026-11-23 00:33:15"
-    },
-    {
-      "source_site": "한국사회복지저널",
-      "title": "광주시의회, 유튜브 구독 이벤트…총 100명에 커피 쿠폰 증정",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBc2hNLThPM1NXaFdWekR5RGloQTV0X1c5VTRneWZzcUVNZnB0Nk1nckNVSlNkTGI3QnV0cTAwMUN5bHlUR2JiOGdRZnhOWkFUSXI1Zkt2MXRkMTBjaGxmTnM1a3VMS25HQ2ZV?oc=5",
-      "created_at": "2026-11-23 00:29:44"
-    },
-    {
-      "source_site": "나눔경제뉴스",
-      "title": "케이뱅크, 소상공인 연말 이벤트…2027년 달력 증정·커피 쿠폰 제공",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WOGtEQTZWMk1WczY1a21vY3FYTzZma0Qya04zd0gtNlVOcmtHRVhHX1hQYUUzam1MMW16QURHNU5mM3NwMkRQUHJDWFY4aXlhUzR6azNsX3MyQXVtZmxYdlNuckdPM1dyb3MtUQ?oc=5",
-      "created_at": "2026-11-22 21:57:58"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "건축내화재 KS 개정…샌드위치패널 두께 다양화·화재안전 기준 강화",
+      "detail": "전기신문",
+      "action": "개정",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43VlMyNXRlY0ZLN1hVeEJUdUs3ZVRQYUF3MXlpR0ZUQl8wczctdzU5MTRDbXFMcWctOVotN3AtYS00UmFIdnkxdG9GaEh1ODV0ZzJ3elpiYXNnc0hPMFhOeGkzcnZqREpkTkVvadIBcEFVX3lxTFBIN3Q2NHNPaHpiLWJ6MlNXYXB5SGcxTGpnbF9IZlZzZ1lPb1J1ekxTZl9IdjZweHdvME9odVpSN0NPRzFTY3FJbjZQcERGc2ZCSXZtYllwenVEcmNGd0VWenVBY3gzMml4cjI4cTlHWlk?oc=5",
+      "site": "gnews_전기신문",
+      "created_at": "2026-11-03 08:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "국민 목소리 반영한 소방기준 개정… 국립소방연구원, NFTC 개정안 마무리 박차",
+      "detail": "안전정보",
+      "action": "개정",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdmp6aFdVOXdOVGVfMmRhNUw1S2doMU1EeVpNc1FwMHRuZ1JEYnJMX2VVZUVwUTA4YTU4a2lDa0JESzVFUG0wMTVCdUkxWEJvM2ItTVlzcUdDa3VVcU91Q3RJUE45NzhoZ3Ew?oc=5",
+      "site": "gnews_안전정보",
+      "created_at": "2026-08-26 07:00:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "무선통신보조설비의 화재안전기술기준(NFTC 505) 일부개정안 행정예고",
@@ -736,32 +754,6 @@
       "source_site": "소방청",
       "official": true,
       "created_at": "2026-11-09 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "소방공무원 임용령 일부개정령안 입법예고",
-      "detail": "대통령령 · 공고 2026-217",
-      "action": "입법예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-21",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89404",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-09 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "119구조·구급에 관한 법률 시행령 일부개정령안 입법예고",
-      "detail": "대통령령 · 공고 2026-213",
-      "action": "입법예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-16",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89378",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-06 09:00:00"
     }
   ]
 }

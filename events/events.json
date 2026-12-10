@@ -1,6 +1,15 @@
 {
   "giveaways": [
     {
+      "source_site": "매일경제",
+      "title": "“금요일에 만나요” 축제 앱 ‘왔쑈’ 출시...5주간 경품 추첨 이벤트 진행",
+      "category": "공모전",
+      "prize": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90ZzA0TmZiNmxHTWtlS2gwdzVTTVAzVktfZ2Q4VHgyQWJGT3VLZWRLYUZ1bnBySTVfWUY3NWhabWZTMjF3ZHdiVWY2MExWSXF5ckJJ?oc=5",
+      "created_at": "2026-12-10 07:44:54"
+    },
+    {
       "source_site": "수산인신문",
       "title": "건전한 낚시문화 콘텐츠 공모전",
       "category": "공모전",
@@ -37,8 +46,20 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-09 07:27:43",
+  "last_updated": "2026-12-10 11:03:03",
   "coffee": [
+    {
+      "source_site": "캠페인 인사이트",
+      "title": "[해외 캠페인] 스타벅스, 품절된 베어리스타 오너먼트 9900개 무료 증정",
+      "category": "커피",
+      "region": "국내",
+      "brand": "스타벅스",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xVVZrMUdxSUxKd3VkY1pTS3p4ZTB6QVZXSzF1eFdrOWZnbTI0dWJ4WUJUZVRncE9HcXhISTRaRGJuQWNtVG9HSkRhM3BqTzRQOVBZLWtjTU9rT2hnLVdVY3E5VERyNXRmZWJBbU1QemFac205?oc=5",
+      "created_at": "2026-12-09 23:01:41"
+    },
     {
       "source_site": "미주중앙일보",
       "title": "스타벅스 커피 30년간 매일 무료…8일부터 경품 행사 시작",
@@ -386,21 +407,35 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FR2NCWEpvY2xvV1loMXVoZjB0Y0ZXNWx5eTV5OExLR0paMWRPR2FpeEpuZnVhWkliRkpsUDd4RDZSendmcFdub3M2bnB0dnY5aGJNTmJaMmFXZw?oc=5",
       "created_at": "2026-11-17 23:54:00"
-    },
-    {
-      "source_site": "일간경기",
-      "title": "광주시의회, 유튜브 구독 이벤트 참여하면 1만원 커피쿠폰 쏜다",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": null,
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wN25EWW04ZWJEeTc4ODBPTUpfUDg4VVNlM1ZyYXA1dkVxVmZZNFFSWHBRQ3V1XzdjVEhvdERyVzRFaUNuVHpHTHBKYmt3d0s4UUh0S1NxNmNkUEZDQ1plYTd6dWs4cEc1?oc=5",
-      "created_at": "2026-11-23 00:33:15"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방공무원 임용령 일부개정령안 입법예고",
+      "detail": "대통령령 · 공고 2026-217",
+      "action": "입법예고",
+      "status": "진행",
+      "period": "의견제출 ~2026-12-21",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89404",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-09 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "119구조·구급에 관한 법률 시행령 일부개정령안 입법예고",
+      "detail": "대통령령 · 공고 2026-213",
+      "action": "입법예고",
+      "status": "진행",
+      "period": "의견제출 ~2026-12-16",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89378",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-06 09:00:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "건축내화재 KS 개정…샌드위치패널 두께 다양화·화재안전 기준 강화",
@@ -541,19 +576,6 @@
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1US3JqSkFORElsYUNuVEE2XzNSbEdrOFh1aXdibWlyb2t3bVNjNEs2RldFMHZES3lPdklnQjV2ajJjSi1rT0E?oc=5",
       "site": "gnews_FPN-소방방재신문",
       "created_at": "2026-09-16 07:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "소방청과 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-      "detail": "부령 · 공고 2026-153",
-      "action": "입법예고",
-      "status": null,
-      "period": "의견제출 ~2026-08-18",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88064",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-08-11 09:00:00"
     },
     {
       "kind": "🚒 소방 법령",
@@ -741,19 +763,6 @@
       "source_site": "소방청",
       "official": true,
       "created_at": "2026-11-12 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "소방공무원 승진임용 규정 일부개정령안 입법예고",
-      "detail": "대통령령 · 공고 2026-216",
-      "action": "입법예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-21",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89406",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-09 09:00:00"
     }
   ]
 }

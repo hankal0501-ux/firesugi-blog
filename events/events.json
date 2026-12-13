@@ -46,8 +46,32 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-12 12:08:36",
+  "last_updated": "2026-12-13 09:53:59",
   "coffee": [
+    {
+      "source_site": "매일경제",
+      "title": "매경플러스 구독하면 커피쿠폰 드려요",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GZzJ3OWpUcEVlNWtBQWgzeXNTaGJCNzVocEJMMDZoeVBXUG40cE1sTFJ5cEExdk5fV1RmdnlWWm82UkpZMm1xT3JHaS1lMDIwMXhn?oc=5",
+      "created_at": "2026-12-13 07:03:52"
+    },
+    {
+      "source_site": "스포츠서울",
+      "title": "스타벅스·네이버페이 손잡았다…QR 결제 도입하고 연말 이벤트",
+      "category": "커피",
+      "region": "국내",
+      "brand": "스타벅스",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yRnJ0bWhwRms5YXJFZFlXb2EzMlRPLVZfUVltU213YVRMOWZUa05Ea2NaWExqXzZrSzMyM1cyN0E5XzlSWWJRV2NJQVpGSHBodTRib2FJdXc?oc=5",
+      "created_at": "2026-12-13 07:49:36"
+    },
     {
       "source_site": "뉴시스",
       "title": "커피 쿠폰부터 디지털 콘텐츠 이용권까지…11번가 'e쿠폰 핫딜'",
@@ -313,18 +337,6 @@
       "created_at": "2026-11-29 21:10:00"
     },
     {
-      "source_site": "한국경제",
-      "title": "50명 한정 NCT 팬사인회…메가커피 프리퀀시 이벤트",
-      "category": "커피",
-      "region": "국내",
-      "brand": "메가커피",
-      "prize": null,
-      "prize_class": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12N09kbFI3VHNmYjE4d2hxZE8teld3WkQ0MFc4Q2FwNnRLQXQtWmdPRXhyemJTcEczYnJYWVJ5ek9MM3FTOHJmbjJSdWFFakdQeEhHOWc0bUhHdw?oc=5",
-      "created_at": "2026-11-13 08:00:00"
-    },
-    {
       "source_site": "한겨레",
       "title": "민주노총, ‘특정후보 투표 독려·커피쿠폰 약속’ 2개 지부 표 무효 처리",
       "category": "커피",
@@ -395,21 +407,18 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIeVh3TUtaajJGa056Y08ta25yYmhQcGxNcVJfSjB0TDBRaVhDd3Z1aVZzTkdteTJHWFNYMmUtekhBUF9EN0VoRXRlUQ?oc=5",
       "created_at": "2026-11-24 09:50:30"
-    },
-    {
-      "source_site": "신아일보",
-      "title": "스타벅스, 기업 선물 구매 혜택 확대…비즈몰서 카드 5% 증정",
-      "category": "커피",
-      "region": "국내",
-      "brand": "스타벅스",
-      "prize": null,
-      "prize_class": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvWTRHUzBoa0RUcHpTOVZYUWprNmRWLUVJaTIzYm1HZWRvZ29la3phZDVHRkpTTnlteFBULXlqaDhpR01uY2tLM2h2NUh1Z3BCblpjb01ldV9hZGJPRzRhV2k1bkpoUV85ZjFXMi14UFg?oc=5",
-      "created_at": "2026-11-24 07:10:00"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "청주동부소방서, 소방시설법 개정에 따른 변경사항 안내:FPN Daily - FPN-소방방재신문",
+      "detail": "FPN-소방방재신문",
+      "action": "개정",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZDFSUkNwbVQwMUh6SjNTUnJkQ2dwOFktY2d4SWxyNEVWMXBZbFVoRm9iNjRCVFZibnVDZnB6UThTYklXZk1RM0JkejQ4aUllSHVZb3lFWThCd1FNOVU2dDVwaHh0UkI5b1hZSUFYTllfZnJxT0llY3A4aXB6RTh2RWtpTWh1cTlSRlZOTm03OFQ3MWMtOWh6a3V4ekxwN1d4OXVvaWFxZlZOYnIzdDE0SjA5TTdscmFoZzh3LXZXcmg5bVVkS29sWU51a3U?oc=5",
+      "site": "gnews_FPN-소방방재신문",
+      "created_at": "2026-12-08 05:52:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "소방공무원 승진임용 규정 일부개정령안 입법예고",
@@ -742,15 +751,6 @@
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uVjdFQVljLVJsWHI0UE16UGpwczBLYkF0clBPOU9jS2VvN1ZUWDRKUnFXaG91Y3EzcUVDbzdTaWJXdVZuM3c?oc=5",
       "site": "gnews_소방방재신문",
       "created_at": "2026-11-23 06:25:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "소방기본법 개정 발맞춰 소방 지휘관 1400명 '산불 특별교육'",
-      "detail": "노컷뉴스",
-      "action": "개정",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPcU42NTU5eWxvMEdiNXVSMFZZcVFWSEx2ZTZ2T2ZzQV9vdjNDSTJfV2FSSGY0dDF3UTlvSkotS0RwaHg5ZERVNWszbkpDcFlPU3c?oc=5",
-      "site": "gnews_노컷뉴스",
-      "created_at": "2026-11-15 03:00:00"
     }
   ]
 }

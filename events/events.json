@@ -46,7 +46,7 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-13 09:53:59",
+  "last_updated": "2026-12-14 10:28:21",
   "coffee": [
     {
       "source_site": "매일경제",
@@ -412,6 +412,54 @@
   "firelaw": [
     {
       "kind": "🚒 소방 법령",
+      "title": "소방기본법 시행규칙 일부개정령안 입법예고",
+      "detail": "부령 · 공고 2026-244",
+      "action": "입법예고",
+      "status": "진행",
+      "period": "의견제출 ~2027-01-25",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89908",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-12-14 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방용품의 품질관리 등에 관한 규칙 일부개정령안 입법예고",
+      "detail": "부령 · 공고 2026-218",
+      "action": "입법예고",
+      "status": "진행",
+      "period": "의견제출 ~2026-12-22",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89456",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-12 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방시설 설치 및 관리에 관한 법률 시행령 일부개정령안 재입법예고",
+      "detail": "대통령령 · 공고 2026-219",
+      "action": "입법예고",
+      "status": "진행",
+      "period": "의견제출 ~2026-12-22",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89480",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-12 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방기본법 개정 발맞춰 소방 지휘관 1400명 '산불 특별교육'",
+      "detail": "노컷뉴스",
+      "action": "개정",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPcU42NTU5eWxvMEdiNXVSMFZZcVFWSEx2ZTZ2T2ZzQV9vdjNDSTJfV2FSSGY0dDF3UTlvSkotS0RwaHg5ZERVNWszbkpDcFlPU3c?oc=5",
+      "site": "gnews_노컷뉴스",
+      "created_at": "2026-11-15 08:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
       "title": "청주동부소방서, 소방시설법 개정에 따른 변경사항 안내:FPN Daily - FPN-소방방재신문",
       "detail": "FPN-소방방재신문",
       "action": "개정",
@@ -703,54 +751,6 @@
       "source_site": "소방청",
       "official": true,
       "created_at": "2026-11-25 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "중계기의 형식승인 및 제품검사의 기술기준 개정안 행정예고",
-      "detail": "고시 · 공고 2026-229",
-      "action": "행정예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-15",
-      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47788?announceType=TYPE6&mappingAdmRulSeq=2000000333136",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-25 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "휴대용비상조명등의 성능인증 및 제품검사의 기술기준 개정안 행정예고",
-      "detail": "고시 · 공고 2026-230",
-      "action": "행정예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-15",
-      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47746?announceType=TYPE6&mappingAdmRulSeq=2000000333094",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-25 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "119구조·구급에 관한 법률 시행규칙 일부개정령안 입법예고",
-      "detail": "부령 · 공고 2026-222",
-      "action": "입법예고",
-      "status": "진행",
-      "period": "의견제출 ~2027-01-04",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89552",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-23 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "소방시설 기준 손질… ‘소방시설법 시행령’ 개정안 재입법 예고",
-      "detail": "소방방재신문",
-      "action": "입법예고",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uVjdFQVljLVJsWHI0UE16UGpwczBLYkF0clBPOU9jS2VvN1ZUWDRKUnFXaG91Y3EzcUVDbzdTaWJXdVZuM3c?oc=5",
-      "site": "gnews_소방방재신문",
-      "created_at": "2026-11-23 06:25:00"
     }
   ]
 }

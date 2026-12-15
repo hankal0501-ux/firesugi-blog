@@ -1,6 +1,15 @@
 {
   "giveaways": [
     {
+      "source_site": "뉴시스",
+      "title": "축제 플랫폼 '왔쑈', 전국 겨울축제 10곳 선정…5주간 경품 추첨 이벤트",
+      "category": "공모전",
+      "prize": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xQnlxaUxSeVNqWTBQSkIxYmUtZ095V09tMV9VU1R6NGtwSDg0cGEzbk1TdllOQXVDYUttVEZTNnRLTlRRalRLTWZGcUl5cEVObnlsRXljOHRlNHVUUDNHYtIBeEFVX3lxTE5kRW5PVVNHbXU4el9IMW8zMnVLeGRZYVJRN2lTLVFBTWptRW05d0Y5eUNZMDNMV3M1RVdBMUt3WGNXb0w5bnAzT01EV2M2bURRcGZJa042ZHB6TWJJek5tRGdVMDI5cmtVS184Q21hQVk4Y0Y1QW9jTw?oc=5",
+      "created_at": "2026-12-15 01:46:57"
+    },
+    {
       "source_site": "매일경제",
       "title": "“금요일에 만나요” 축제 앱 ‘왔쑈’ 출시...5주간 경품 추첨 이벤트 진행",
       "category": "공모전",
@@ -46,8 +55,20 @@
       "created_at": "2026-11-20 03:05:59"
     }
   ],
-  "last_updated": "2026-12-14 10:28:21",
+  "last_updated": "2026-12-15 16:23:41",
   "coffee": [
+    {
+      "source_site": "시선뉴스",
+      "title": "하이다이아, 예비부부들을 위한 '따뜻한 웨딩밴드 투어' 커피 쿠폰 증정 이벤트 진행",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "커피 쿠폰",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93bVlFdjliUFpjMmdRU0N4WmxzNXdTMnhZTWVVcnRRT2Zza0JYMzI5VXJxWlRYVHg0ZF9RX0RIdzdPaFhEUWZlREtkYmJhUnBRZ3FFOC1VYVROQnFIRzF4UTJnQUhXdUlHRjdSeHNn0gFyQVVfeXFMUHQ3TGxfVWtodGhkbG8xYzQwOUN5bTUzaUdTbC1QRDZTSG1kX2pEZFU2Z0xPWXJWWTNIMG14bnNkbllaRXRTaTF3R0lYR050T2JjV2tmR1Uzbl9CR2NDVXhkakpFRkZQbTk4Z0ZUSGlWeTRB?oc=5",
+      "created_at": "2026-12-15 07:59:45"
+    },
     {
       "source_site": "매일경제",
       "title": "매경플러스 구독하면 커피쿠폰 드려요",
@@ -395,21 +416,57 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oN1h6N1ppQzVzU2dlNXlOaGVrV25VWGF5QjBRRDBQLXUxbDN1UVhzQ1VibFM4REk3NDg2Zl9SX0VULWJoaFJURjFBcw?oc=5",
       "created_at": "2026-11-24 09:58:26"
-    },
-    {
-      "source_site": "재경일보",
-      "title": "민주노총 선거에 커피 쿠폰 약속…선관위 긴급 제재 논의 : 사회",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIeVh3TUtaajJGa056Y08ta25yYmhQcGxNcVJfSjB0TDBRaVhDd3Z1aVZzTkdteTJHWFNYMmUtekhBUF9EN0VoRXRlUQ?oc=5",
-      "created_at": "2026-11-24 09:50:30"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "119구조·구급에 관한 법률 시행규칙 일부개정령안 입법예고",
+      "detail": "부령 · 공고 2026-222",
+      "action": "입법예고",
+      "status": "진행",
+      "period": "의견제출 ~2027-01-04",
+      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89552",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-23 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "중계기의 형식승인 및 제품검사의 기술기준 개정안 행정예고",
+      "detail": "고시 · 공고 2026-229",
+      "action": "행정예고",
+      "status": null,
+      "period": "의견제출 ~2026-12-15",
+      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47788?announceType=TYPE6&mappingAdmRulSeq=2000000333136",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-25 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "휴대용비상조명등의 성능인증 및 제품검사의 기술기준 개정안 행정예고",
+      "detail": "고시 · 공고 2026-230",
+      "action": "행정예고",
+      "status": null,
+      "period": "의견제출 ~2026-12-15",
+      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47746?announceType=TYPE6&mappingAdmRulSeq=2000000333094",
+      "site": "nfa",
+      "source_site": "소방청",
+      "official": true,
+      "created_at": "2026-11-25 09:00:00"
+    },
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방시설 기준 손질… ‘소방시설법 시행령’ 개정안 재입법 예고 - FPN-소방방재신문",
+      "detail": "FPN-소방방재신문",
+      "action": "입법예고",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uVjdFQVljLVJsWHI0UE16UGpwczBLYkF0clBPOU9jS2VvN1ZUWDRKUnFXaG91Y3EzcUVDbzdTaWJXdVZuM3c?oc=5",
+      "site": "gnews_FPN-소방방재신문",
+      "created_at": "2026-11-23 08:00:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "소방기본법 시행규칙 일부개정령안 입법예고",
@@ -695,58 +752,6 @@
       "status": "진행",
       "period": "의견제출 ~2026-12-15",
       "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47794?announceType=TYPE6&mappingAdmRulSeq=2000000333142",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-25 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "소방전원공급장치의 성능인증 및 제품검사의 기술기준 개정안 행정예고",
-      "detail": "고시 · 공고 2026-225",
-      "action": "행정예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-15",
-      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47786?announceType=TYPE6&mappingAdmRulSeq=2000000333128",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-25 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "예비전원의 성능인증 및 제품검사의 기술기준 개정안 행정예고",
-      "detail": "고시 · 공고 2026-226",
-      "action": "행정예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-15",
-      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47784?announceType=TYPE6&mappingAdmRulSeq=2000000333126",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-25 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "자동폐쇄장치의 성능인증 및 제품검사의 기술기준 개정안 행정예고",
-      "detail": "고시 · 공고 2026-227",
-      "action": "행정예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-15",
-      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47792?announceType=TYPE6&mappingAdmRulSeq=2000000333140",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-25 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "자동화재속보설비의 속보기의 성능인증 및 제품검사 기술기준 개정안 행정예고",
-      "detail": "고시 · 공고 2026-228",
-      "action": "행정예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-15",
-      "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47790?announceType=TYPE6&mappingAdmRulSeq=2000000333138",
       "site": "nfa",
       "source_site": "소방청",
       "official": true,

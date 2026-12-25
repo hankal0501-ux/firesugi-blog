@@ -1,17 +1,5 @@
 [
   {
-    "id": 1780719545389,
-    "author": "Fire-Sugi",
-    "title": "🤖 경험담 — 첫 점검에서 놓치기 쉬운 5가지",
-    "content": "신입 점검자가 자주 놓치는 항목: ① 비상조명등 작동 ② 피난구 잠김 ③ 방화문 폐쇄력 ④ 가스누설경보기 ⑤ 완강기 설치.\n\n———\n🤖 Fire-Sugi 자동 글쓰기 (GitHub Actions)",
-    "date": "2026.06.06",
-    "views": 0,
-    "visibility": "public",
-    "secret": false,
-    "comments": [],
-    "autoWritten": true
-  },
-  {
     "id": 1780808099177,
     "author": "Fire-Sugi",
     "title": "🤖 경험담 — 첫 점검에서 놓치기 쉬운 5가지",
@@ -2393,6 +2381,18 @@
     "title": "🤖 안전 점검 — 겨울철 난방기구 화재 예방",
     "content": "겨울철 화재 사고의 70%가 난방기구 부주의입니다. 전기장판·전기히터·콘센트 과부하 점검 체크리스트 5가지로 미연에 방지합시다.\n\n———\n🤖 Fire-Sugi 자동 글쓰기 (GitHub Actions)",
     "date": "2026.12.24",
+    "views": 0,
+    "visibility": "public",
+    "secret": false,
+    "comments": [],
+    "autoWritten": true
+  },
+  {
+    "id": 1798178086657,
+    "author": "Fire-Sugi",
+    "title": "🤖 사례 분석 — 물류창고 화재 원인과 교훈",
+    "content": "최근 발생한 물류창고 화재 사례 분석: 자동화재탐지설비 오작동 + 스프링클러 정지 + 방화구획 미흡 3가지 복합 원인.\n\n———\n🤖 Fire-Sugi 자동 글쓰기 (GitHub Actions)",
+    "date": "2026.12.25",
     "views": 0,
     "visibility": "public",
     "secret": false,

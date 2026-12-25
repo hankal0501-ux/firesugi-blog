@@ -46,8 +46,32 @@
       "created_at": "2026-11-26 00:31:55"
     }
   ],
-  "last_updated": "2026-12-24 03:00:34",
+  "last_updated": "2026-12-25 02:54:04",
   "coffee": [
+    {
+      "source_site": "컨슈머타임스",
+      "title": "스타벅스 코리아, 해경에 '마이 스타 커피' 증정 및 5000만원 기부",
+      "category": "커피",
+      "region": "국내",
+      "brand": "스타벅스",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNTQwVFlsalExRHJhQmcta081QXU1c1Z1RU0xZVc1ZWliLTEtZl92TWQ2enVZRkgwZThSanY2a3FhUjRUalRhYmFNbkU1MnhuQXhuOWk3R0I2a3FCNDBWaXFxaERuZ0JNb3c?oc=5",
+      "created_at": "2026-12-24 05:31:38"
+    },
+    {
+      "source_site": "뽐뿌 쿠폰·이벤트",
+      "title": "[KB Pay] 오늘의 퀴즈 12/25자 정답 (& 쇼핑라이브 10시 30분 1개, 20시 1개)",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "아메리카노",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122340",
+      "created_at": "2026-12-25 01:00:18"
+    },
     {
       "source_site": "뉴스1",
       "title": "코레일 '올해 최고 서비스' 투표…500명 추첨 커피 쿠폰 증정",
@@ -347,33 +371,18 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaNnVnc2FuMzh6MlVwQTRWLW5HQWpHaWkzSDBOQmdNSkd5b2k2LTlpY0lSVjZtZzBiRXR2VGMtalNDS0FRU1YwV2k1WXk2ZkFDblJiY1k1dExpVXRrbkh2VGFsenRpbmtXaWY0Mzh6LWxJaUpZMXVJ?oc=5",
       "created_at": "2026-11-25 08:27:00"
-    },
-    {
-      "source_site": "한국일보",
-      "title": "민주노총 위원장 선거서 \"커피 쿠폰\" 약속… \"최고 수준 제재\"",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDZ1huVV8zeEZzVW1RTEI5eEl6VDJzYXA3SmtTX1ZqeC1mRmlyclBIVTZKMFZ5ZzFubXJmbnIzSHdQNFhwdHRyOHlERlZqWm9YV25LUlhpd0hqOU9Tc1ZXcUU0bUtHeGl5RTFFc2RFWmh5NE3SAXNBVV95cUxQQ2dYblVfM3hGc1VtUUxCOXhJelQyc2FwN0prU19WangtZkZpcnJQSFU2SjBWeWcxbm1yZm5yM0h3UDRYcHR0cjh5REZWalpvWFduS1JYaXdIajlPU3NWV3FFNG1LR3hpeUUxRXNkRVpoeTRN?oc=5",
-      "created_at": "2026-11-24 13:09:00"
-    },
-    {
-      "source_site": "재경일보",
-      "title": "민주노총 선관위, 커피쿠폰 배포 지부에 최고 수준 제재 방침 : 사회",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": null,
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oN1h6N1ppQzVzU2dlNXlOaGVrV25VWGF5QjBRRDBQLXUxbDN1UVhzQ1VibFM4REk3NDg2Zl9SX0VULWJoaFJURjFBcw?oc=5",
-      "created_at": "2026-11-24 09:58:26"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방장비기술심의위원회 역할 커진다… ‘소방장비관리법 시행령’ 입법 예고",
+      "detail": "소방방재신문",
+      "action": "입법예고",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA5d0hvMWdTOUVTRXpVdW5ZQWVxQTRMRXcwOWhSeGIxaldNUHRmaEN0VVJVWEpYczZad0RpakYzU21BMTlFNUE?oc=5",
+      "site": "gnews_소방방재신문",
+      "created_at": "2026-09-10 07:00:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "산불 대응, ‘지원’ 아닌 소방 고유업무로… ‘소방기본법’ 개정 추진 - FPN-소방방재신문",
@@ -627,15 +636,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43VlMyNXRlY0ZLN1hVeEJUdUs3ZVRQYUF3MXlpR0ZUQl8wczctdzU5MTRDbXFMcWctOVotN3AtYS00UmFIdnkxdG9GaEh1ODV0ZzJ3elpiYXNnc0hPMFhOeGkzcnZqREpkTkVvadIBcEFVX3lxTFBIN3Q2NHNPaHpiLWJ6MlNXYXB5SGcxTGpnbF9IZlZzZ1lPb1J1ekxTZl9IdjZweHdvME9odVpSN0NPRzFTY3FJbjZQcERGc2ZCSXZtYllwenVEcmNGd0VWenVBY3gzMml4cjI4cTlHWlk?oc=5",
       "site": "gnews_전기신문",
       "created_at": "2026-11-03 08:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "국민 목소리 반영한 소방기준 개정… 국립소방연구원, NFTC 개정안 마무리 박차",
-      "detail": "안전정보",
-      "action": "개정",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdmp6aFdVOXdOVGVfMmRhNUw1S2doMU1EeVpNc1FwMHRuZ1JEYnJMX2VVZUVwUTA4YTU4a2lDa0JESzVFUG0wMTVCdUkxWEJvM2ItTVlzcUdDa3VVcU91Q3RJUE45NzhoZ3Ew?oc=5",
-      "site": "gnews_안전정보",
-      "created_at": "2026-08-26 07:00:00"
     },
     {
       "kind": "🚒 소방 법령",

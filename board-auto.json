@@ -1,17 +1,5 @@
 [
   {
-    "id": 1780894842599,
-    "author": "Fire-Sugi",
-    "title": "🤖 팁 — 소방시설 종합조회로 즉시 진단",
-    "content": "건물 주소만 입력하면 설치된 소방시설 종류·점검 이력 즉시 조회. AI 분석으로 누락 가능성도 자동 표시.\n\n———\n🤖 Fire-Sugi 자동 글쓰기 (GitHub Actions)",
-    "date": "2026.06.08",
-    "views": 0,
-    "visibility": "public",
-    "secret": false,
-    "comments": [],
-    "autoWritten": true
-  },
-  {
     "id": 1780979551971,
     "author": "Fire-Sugi",
     "title": "🤖 질문 — 옥상 헬리포트 도장 주기는?",
@@ -2393,6 +2381,18 @@
     "title": "🤖 실무 팁 — 점검 지적서 작성 노하우",
     "content": "지적사항을 명확히 기록하려면 ① 위치 ② 위반 조항 ③ 사진 ④ 시정 기한 4요소가 필수. 모호한 표현은 후속 분쟁 원인.\n\n———\n🤖 Fire-Sugi 자동 글쓰기 (GitHub Actions)",
     "date": "2026.12.26",
+    "views": 0,
+    "visibility": "public",
+    "secret": false,
+    "comments": [],
+    "autoWritten": true
+  },
+  {
+    "id": 1798349893801,
+    "author": "Fire-Sugi",
+    "title": "🤖 안내 — 다음 달 화재안전조사 일정",
+    "content": "관할 소방서에서 다음 달 둘째 주 화재안전조사 예정. 다중이용업소 대상 사전 점검 권장.\n\n———\n🤖 Fire-Sugi 자동 글쓰기 (GitHub Actions)",
+    "date": "2026.12.27",
     "views": 0,
     "visibility": "public",
     "secret": false,

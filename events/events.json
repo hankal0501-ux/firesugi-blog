@@ -28,8 +28,20 @@
       "created_at": "2026-11-30 00:44:00"
     }
   ],
-  "last_updated": "2026-12-28 02:39:18",
+  "last_updated": "2026-12-29 04:34:08",
   "coffee": [
+    {
+      "source_site": "와우투데이",
+      "title": "투썸플레이스 겨울 딸기 시즌 개막…생딸기 주스·라떼 10% 할인 쿠폰 증정",
+      "category": "커피",
+      "region": "국내",
+      "brand": "투썸플레이스",
+      "prize": "라떼",
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rcklVUUNoNTA2aHQzalFYalZnNjBMMGhQZ1Rndm5xM0FKaXpNdklMenhRNFAzQ0ZZWjZhUG4zdVRjMnhoLURka2FkNThhU2RoOVg1bjZR?oc=5",
+      "created_at": "2026-12-28 15:08:16"
+    },
     {
       "source_site": "뉴스1",
       "title": "\"경쟁사 커피 쿠폰을 왜 주나요\"…소상공인이 털어놓은 생업 현장",
@@ -295,18 +307,6 @@
       "created_at": "2026-12-01 10:20:33"
     },
     {
-      "source_site": "국제신문",
-      "title": "민주노총, `투표 참여하면 커피쿠폰 지급` 2개 지부 표 무효처리",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": null,
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOEpwdmFQQ001elJUZ1hpVXZZZzlqWVZHUjlMeTZPaDFNQWNRdDVKUW1jRElLUTF6Ql9BVWotR2M3WTFDazNYV1lsR1FpbC01alJoRjRVdjR6ZjUxMmMwRE5JMEozQ3BQTzJIdHJ0WllaNDJ2T1R4VjdfcVcxTDFpLWNXN3gxS0I5dkkwbXF3?oc=5",
-      "created_at": "2026-11-28 05:25:00"
-    },
-    {
       "source_site": "네이트뷰",
       "title": "스타벅스 이벤트 베이커리 키티 겨울 한정 프로모션",
       "category": "커피",
@@ -329,33 +329,18 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcnhrNDAyalU5bnBrWUNzTF9DZzZlc3h3M0JjX0Vib1p1d0dZZ09lWnVaUEo3WUlBNWNWMlBOLTQ0ZjB2VV9IZkNicmRMWVFtWHpUY244aDJaRUg4S2twTk10N21nTDNab0xnd0dhNFdVMlk?oc=5",
       "created_at": "2026-11-29 21:10:00"
-    },
-    {
-      "source_site": "한겨레",
-      "title": "민주노총, ‘특정후보 투표 독려·커피쿠폰 약속’ 2개 지부 표 무효 처리",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": null,
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiNlFYai1HU2p3VDllQkdrSGE3QWIydHViUWcwbDlQblBmU3BkcEZzdHpzaWFCTVc3UTlJcDNMbk1ZeUpGcGhQR2EwcldCcjk1c0pFcnhoZk43dzgyVWh5RXNYdEM?oc=5",
-      "created_at": "2026-11-29 03:01:00"
-    },
-    {
-      "source_site": "OhmyNews",
-      "title": "민주노총 선관위, '투표하면 커피 쿠폰'... 지부 2곳 투표 무효 처리",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CMTg3TzJSTUVPdlMxdVFRYkxKdDdFN3hMSlhJdGh0ODhOcnBrcERFTS13QUFTTHdMWWR4cDB3TktSaE9VSVR5QU1vYjhhM3BielBnc2hhN3RleUIwSUxKdVBoUmxWQTdNcHB4cHlGMmc4ZG1YZDJv0gF0QVVfeXFMTnJ5VGlrV1NGWUNnbFNkM3lZdHd3RlRwREx1UUFzUVBiY1RacVc2M0Vkb1JaOFFBT2NjRGFnanZBRTNLTEhFWWFmZklfT3B2aGZOZ21iR2RVQnJKX0g4bEZMSlBNQjlkTElhLXdLaDV1cVFnWVk?oc=5",
-      "created_at": "2026-11-28 08:40:00"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "건축내화재 KS 개정…샌드위치패널 두께 다양화·화재안전 기준 강화",
+      "detail": "전기신문",
+      "action": "개정",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43VlMyNXRlY0ZLN1hVeEJUdUs3ZVRQYUF3MXlpR0ZUQl8wczctdzU5MTRDbXFMcWctOVotN3AtYS00UmFIdnkxdG9GaEh1ODV0ZzJ3elpiYXNnc0hPMFhOeGkzcnZqREpkTkVvadIBcEFVX3lxTFBIN3Q2NHNPaHpiLWJ6MlNXYXB5SGcxTGpnbF9IZlZzZ1lPb1J1ekxTZl9IdjZweHdvME9odVpSN0NPRzFTY3FJbjZQcERGc2ZCSXZtYllwenVEcmNGd0VWenVBY3gzMml4cjI4cTlHWlk?oc=5",
+      "site": "gnews_전기신문",
+      "created_at": "2026-11-03 08:00:00"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "[국회입법] 조계원의원 등 10인, 소방기본법 일부개정법률안 발의",
@@ -688,19 +673,6 @@
       "source_site": "소방청",
       "official": true,
       "created_at": "2026-11-09 09:00:00"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "119구조·구급에 관한 법률 시행령 일부개정령안 입법예고",
-      "detail": "대통령령 · 공고 2026-213",
-      "action": "입법예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-16",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89378",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-06 09:00:00"
     }
   ]
 }

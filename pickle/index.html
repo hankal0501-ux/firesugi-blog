@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>피클 작업명령 | Fire-Sugi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f3;color:#172e23;font:16px/1.6 system-ui,sans-serif}header{background:#123b2b;color:white;padding:14px max(20px,calc((100vw - 740px)/2))}header a{color:white;text-decoration:none;white-space:nowrap}main{max-width:780px;margin:auto;padding:30px 20px 60px}h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:14px 0}h2{font-size:21px;margin:0 0 12px}section{padding:22px;margin-top:18px;background:white;border:1px solid #d6e2db;border-radius:16px}label{display:block;margin:.55em 0}textarea,select{font:inherit;width:100%;padding:12px;border:1px solid #91ab9a;border-radius:8px}textarea{resize:vertical}button,.link{display:inline-block;font:inherit;padding:10px 15px;border-radius:8px;border:1px solid #71907d;background:white;color:#144c31;cursor:pointer;margin:4px 4px 4px 0}.primary{background:#12623d;color:white;border-color:#12623d}.small{color:#496754;font-size:14px}.status{font-weight:650;color:#145536;overflow-wrap:anywhere}input{max-width:100%}button:focus-visible,a:focus-visible{outline:3px solid #db982e}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+</style></head><body><header><a href="../">← Fire-Sugi 소방안전 블로그</a></header><main><h1>피클 작업명령</h1><p>작업을 고르고 명령을 복사해 피클 앱에 보내세요. PC에서는 피클 연결 창과 OneDrive 동기화가 실행 중이어야 합니다.</p>
+<section><h2>작업 요청</h2><label for="task">PC에서 수행할 작업</label><select id="task"><option value="connection_test">PC 연결 시험</option><option value="verify_hydrant">옥내소화전 30장 검수</option></select>
+<p id="rid" class="small"></p><label for="prompt">피클에 보낼 명령</label><textarea id="prompt" rows="5" readonly></textarea>
+<button class="primary" id="copy">명령 복사</button><button id="download">요청 JSON 받기</button><button id="renew">새 요청 번호</button><div class="status" id="notice" role="status"></div>
+<p class="small">수동으로 전달하려면 받은 JSON을 개인 OneDrive의 ‘피클PC/요청’에 저장하세요. 같은 작업을 다시 실행할 때는 새 요청 번호를 사용하세요.</p></section>
+<section><h2>결과 확인</h2><p>피클이 읽어 준 결과를 확인하거나, 개인 OneDrive의 ‘피클PC/결과’에서 받은 결과 JSON을 여세요. 파일은 이 브라우저에서만 읽습니다.</p><label for="file">결과 JSON 열기</label><input id="file" type="file" accept=".json,application/json"><pre id="result" aria-live="polite"></pre></section></main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const tasks={connection_test:'PC 연결 시험',verify_hydrant:'옥내소화전 30장 검수'};
+const newId=()=>'pc-'+crypto.randomUUID();
+let state;
+try{state=JSON.parse(sessionStorage.getItem('pickle-current'));}catch{}
+if(!state||!Object.hasOwn(tasks,state.task)||!/^pc-[a-f0-9-]{36}$/.test(state.id))state={task:'connection_test',id:newId()};
+function render(){
+  get('task').value=state.task;
+  get('rid').textContent='요청 번호  '+state.id;
+  get('prompt').value='내 OneDrive의 피클PC/요청 폴더에 '+state.id+'.json 파일을 만들어 줘. 내용은 '+JSON.stringify({task:state.task})+'야. 피클PC/결과/'+state.id+'.result.json 파일이 생기면 state와 summary 또는 detail을 읽어 줘.';
+  try{sessionStorage.setItem('pickle-current',JSON.stringify(state));}catch{}
+  get('result').textContent='';get('file').value='';get('notice').textContent='';
+}
+render();
+get('task').onchange=()=>{state={task:get('task').value,id:newId()};render()};
+get('renew').onclick=()=>{state.id=newId();render();get('notice').textContent='새 요청 번호를 만들었습니다.'};
+get('copy').onclick=async()=>{try{await navigator.clipboard.writeText(get('prompt').value);get('notice').textContent='복사했습니다. 피클 앱 대화에 붙여넣으세요.'}catch{get('prompt').focus();get('prompt').select();get('notice').textContent='선택된 명령을 복사하세요.'}};
+get('download').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({task:state.task})],{type:'application/json'}));const link=document.createElement('a');link.href=url;link.download=state.id+'.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);get('notice').textContent='다운로드한 파일을 OneDrive의 요청 폴더에 저장하세요.'};
+get('file').onchange=async()=>{try{const file=get('file').files[0];if(!file)return;if(file.size>65536)throw Error('파일이 너무 큽니다.');const v=JSON.parse((await file.text()).replace(/^\uFEFF/,''));if(!v||typeof v.id!=='string'||!['verified','failed'].includes(v.state))throw Error('피클 연결기의 결과 JSON을 선택하세요.');const same=v.id===state.id;get('result').textContent=[same?'현재 요청':'이전 또는 다른 요청','요청 번호  '+v.id,'검증 결과  '+(v.state==='verified'?'통과':'실패'),typeof v.summary==='string'?v.summary:'',typeof v.detail==='string'?v.detail:''].filter(Boolean).join('\n')}catch(e){get('result').textContent='확인 오류 · '+e.message}};
+</script></body></html>

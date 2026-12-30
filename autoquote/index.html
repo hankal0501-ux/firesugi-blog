@@ -14,7 +14,9 @@
   button{padding:8px 16px;border:1px solid #03a04e;border-radius:6px;background:#03a04e;color:#fff;font:inherit;font-weight:bold;cursor:pointer}
   button:disabled{opacity:.5} input{font:inherit;padding:6px 8px;border:1px solid #c5d0e0;border-radius:6px}
   #gate{max-width:420px}
-  #inside{display:flex;gap:14px;align-items:flex-start}
+  #lower{display:flex;gap:14px;align-items:flex-start}
+  #top ol{margin:6px 0} #top p{margin:6px 0}
+  @media (min-width:641px) and (min-height:620px){#top{position:sticky;top:0;z-index:2;box-shadow:0 8px 10px -8px #0004} #side{position:sticky;top:var(--top,0px)}}
   #inside[hidden]{display:none}
   #side{flex:none;width:200px;padding:10px} #view{flex:1;min-width:0;min-height:320px}
   #version{font-size:13px;color:#64748b;border-bottom:1px solid #e2e8f0;padding:2px 6px 10px;margin-bottom:6px}
@@ -24,7 +26,7 @@
   details{border-top:1px solid #e2e8f0} summary{display:flex;gap:8px;align-items:baseline;padding:9px 2px;cursor:pointer}
   summary span{flex:1;font-size:14px} summary time{flex:none;font-size:12px;color:#94a3b8}
   details div{white-space:pre-wrap;font-size:14px;line-height:1.7;background:#f8fafc;border-radius:6px;padding:10px 12px;margin-bottom:10px}
-  @media (max-width:640px){#inside{display:block} #side{width:auto} #menu{display:flex;flex-wrap:wrap} #menu button{width:auto}}
+  @media (max-width:640px){#lower{display:block} #side{width:auto} #menu{display:flex;flex-wrap:wrap} #menu button{width:auto}}
   .dim{color:#64748b;font-size:14px} .bad{color:#c0262d;font-weight:bold}
 </style>
 </head>
@@ -36,13 +38,8 @@
   <p id="msg" class="bad" role="status"></p>
 </form>
 <div id="inside" hidden>
-  <nav id="side" class="card">
-    <div id="version">현재 버전<b id="ver"></b><span id="verDate"></span></div>
-    <div id="menu"></div>
-  </nav>
-  <main id="view" class="card">
-    <h2 id="heading"></h2>
-    <div id="program">
+  <section id="top" class="card">
+    <h2>프로그램 내려받기</h2>
       <p id="now" class="dim"></p>
       <form id="get"><p><input id="filePassword" type="password" autocomplete="off" placeholder="파일 암호" aria-label="파일 암호" required> <button id="download">📥 내려받기</button></p><p id="getMsg" class="bad" role="status"></p></form>
       <ol class="dim">
@@ -53,9 +50,17 @@
       </ol>
       <p>설치한 PC는 <b>프로그램을 켤 때마다 새 버전을 자동으로 받습니다.</b></p>
       <p class="dim">점검 원본과 고객 자료는 각 PC와 N 드라이브에만 있고, 이 페이지로 올라오지 않습니다.</p>
-    </div>
+  </section>
+  <div id="lower">
+  <nav id="side" class="card">
+    <div id="version">현재 버전<b id="ver"></b><span id="verDate"></span></div>
+    <div id="menu"></div>
+  </nav>
+  <main id="view" class="card">
+    <h2 id="heading"></h2>
     <div id="posts"></div>
   </main>
+  </div>
 </div>
 <script>
 const $ = id => document.getElementById(id);
@@ -88,25 +93,23 @@ async function unlock(password, blob) {
 const bytes = text => Uint8Array.from(atob(text), c => c.charCodeAt(0));
 let info;
 
-// 좌측 메뉴: 첫 칸은 내려받기, 나머지는 게시글 분류
-const HOME = "프로그램 내려받기";
-function board(posts, kind = HOME) {
+// 좌측 메뉴는 게시글 분류. 고른 분류의 글을 모두 펼쳐 보인다
+function board(posts, kind = "안내") {
   const el = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
   const kinds = ["안내", "내려받기", "사용법", "버전·기능"];
   const names = {"내려받기": "설치 방법", "버전·기능": "버전 이력"};
   const all = [...kinds, ...new Set(posts.map(p => p.kind).filter(k => !kinds.includes(k)))];
-  $("menu").replaceChildren(...[HOME, ...all].map(k => {
+  $("menu").replaceChildren(...all.map(k => {
     const b = el("button", names[k] || k);
     b.type = "button"; b.setAttribute("aria-pressed", k === kind); b.onclick = () => board(posts, k);
     return b;
   }));
   $("heading").textContent = names[kind] || kind;
-  $("program").hidden = kind !== HOME;
   let list = posts.filter(p => p.kind === kind);
   if (kind === "버전·기능") list = [...list].reverse();   // 최신 버전이 위
-  $("posts").replaceChildren(...list.map((p, i) => {
+  $("posts").replaceChildren(...list.map(p => {
     const item = el("details", ""), head = el("summary", "");
-    item.open = i === 0;
+    item.open = true;
     head.append(el("span", p.title), el("time", p.date));
     item.append(head, el("div", p.body));
     return item;
@@ -128,6 +131,7 @@ $("gate").onsubmit = async event => {
     $("now").textContent = `버전 ${info.version} · ${info.date}${info.notes ? " · " + info.notes : ""}`;
     $("password").value = ""; $("gate").hidden = true; $("inside").hidden = false;
     board(await get("posts.json", "json").catch(() => []));
+    $("side").style.setProperty("--top", $("top").offsetHeight + 8 + "px");
   } catch (error) {
     $("msg").textContent = error.message;
   } finally {

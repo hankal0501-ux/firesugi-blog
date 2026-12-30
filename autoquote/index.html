@@ -27,6 +27,8 @@
   summary span{flex:1;font-size:14px} summary time{flex:none;font-size:12px;color:#94a3b8}
   details div{white-space:pre-wrap;font-size:14px;line-height:1.7;background:#f8fafc;border-radius:6px;padding:10px 12px;margin-bottom:10px}
   @media (max-width:640px){#lower{display:block} #side{width:auto} #menu{display:flex;flex-wrap:wrap} #menu button{width:auto}}
+  dialog{border:1px solid #c5d0e0;border-radius:12px;padding:6px 20px;min-width:260px} dialog::backdrop{background:#0006}
+  #cancel{background:#fff;border-color:#c5d0e0;color:#334155}
   .dim{color:#64748b;font-size:14px} .bad{color:#c0262d;font-weight:bold}
 </style>
 </head>
@@ -41,7 +43,15 @@
   <section id="top" class="card">
     <h2>프로그램 내려받기</h2>
       <p id="now" class="dim"></p>
-      <form id="get"><p><input id="filePassword" type="password" autocomplete="off" placeholder="파일 암호" aria-label="파일 암호" required> <button id="download">📥 내려받기</button></p><p id="getMsg" class="bad" role="status"></p></form>
+      <p><button id="download" type="button">📥 내려받기</button> <span id="done" class="dim" role="status"></span></p>
+    <dialog id="ask">
+      <form id="get">
+        <p><b>파일 암호를 넣어 주세요</b></p>
+        <p><input id="filePassword" type="password" autocomplete="off" aria-label="파일 암호" required></p>
+        <p id="getMsg" class="bad" role="status"></p>
+        <p><button id="ok">확인</button> <button id="cancel" type="button">취소</button></p>
+      </form>
+    </dialog>
       <ol class="dim">
         <li>한글(HWP)이 깔린 윈도우 PC가 필요합니다.</li>
         <li>받은 압축 파일을 <b>모두 풀고</b> <b>설치.bat</b> 을 실행합니다.</li>
@@ -139,19 +149,26 @@ $("gate").onsubmit = async event => {
   }
 };
 
+$("download").onclick = () => {
+  $("filePassword").value = ""; $("getMsg").textContent = ""; $("done").textContent = "";
+  $("ask").showModal(); $("filePassword").focus();
+};
+$("cancel").onclick = () => $("ask").close();
+
 $("get").onsubmit = async event => {
   event.preventDefault();
-  $("download").disabled = true; $("getMsg").textContent = "푸는 중…";
+  $("ok").disabled = true; $("getMsg").textContent = "푸는 중…";
   try {
     const file = await unlock($("filePassword").value, new Uint8Array(await get("package.bin", "arrayBuffer")));
     if (!file) { $("getMsg").textContent = "파일 암호가 맞지 않습니다."; return; }
     const url = URL.createObjectURL(new Blob([file], {type: "application/zip"}));
     Object.assign(document.createElement("a"), {href: url, download: `자동보고서_점검표 및 견적내기_${info.version}.zip`}).click();
-    $("filePassword").value = ""; $("getMsg").textContent = "";
+    $("filePassword").value = ""; $("getMsg").textContent = ""; $("ask").close();
+    $("done").textContent = "내려받기를 시작했습니다. 다운로드 폴더를 확인하세요.";
   } catch (error) {
     $("getMsg").textContent = error.message;
   } finally {
-    $("download").disabled = false;
+    $("ok").disabled = false;
   }
 };
 </script>

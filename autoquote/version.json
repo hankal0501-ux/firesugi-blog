@@ -1,7 +1,7 @@
 {
- "version": "3.5",
- "sha256": "b5afbc954344b781a289d9d691dc3a8d4a242e964246c1951190a1b28bced324",
+ "version": "3.6",
+ "sha256": "f0f31efa88a46d023a729ef3c042b899a312e1fcf118f3c976e9178e543c9abd",
  "date": "2026-12-30",
- "notes": "켤 때 버전 확인, 갱신하기를 누르면 바뀐 파일만 받기",
- "manifest": "a2c65df51820872ae6784c33e63843c00fe7f88ce798e562a1356af331614e2e"
+ "notes": "설치한 프로그램은 8795번 사용, 내려받기 누르면 암호 창",
+ "manifest": "0a86dc5fc7dcbbfe8ada9e5c60c228edc3b71fc8855d32b055262a7626190ae6"
 }

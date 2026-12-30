@@ -1,7 +1,7 @@
 {
- "version": "3.9",
- "sha256": "9ef9a3167e80f41c11d5612cf58a962cd5fbbf257184d330bd4b06601e38a4fe",
+ "version": "3.10",
+ "sha256": "0993ddba63ba6bdd1a75633850d4b45c1940b3f14ab601de954476597af8e180",
  "date": "2026-12-31",
- "notes": "수정 요청에 접속 암호 입력 없앰, 처음 사용 안내, 같은 사업장 작업 파일이 섞이던 문제 수정",
- "manifest": "a51415f60871bd9c63423c5f2fba4002a2c0e6b55e6f6ea4b03b6cbf0ef3527d"
+ "notes": "좌하·우상 같은 위치 말은 오타 검사에서 뺌",
+ "manifest": "689a0c7318985d51a4245d6dd0e5df9a87d759c0ea23869e1d492612f1791b87"
 }

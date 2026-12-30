@@ -1,6 +1,7 @@
 {
- "version": "3.4",
- "sha256": "fbd77561bda1844ce3e98f2ab0e763d0e32959ddd16f665057decb4b55ac4588",
+ "version": "3.5",
+ "sha256": "b5afbc954344b781a289d9d691dc3a8d4a242e964246c1951190a1b28bced324",
  "date": "2026-12-30",
- "notes": "블로그에서 바로 내려받기와 자동 업데이트"
+ "notes": "켤 때 버전 확인, 갱신하기를 누르면 바뀐 파일만 받기",
+ "manifest": "a2c65df51820872ae6784c33e63843c00fe7f88ce798e562a1356af331614e2e"
 }

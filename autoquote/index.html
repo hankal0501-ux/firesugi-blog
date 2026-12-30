@@ -8,18 +8,23 @@
 <meta name="robots" content="noindex">
 <title>자동보고서_점검표 및 견적내기</title>
 <style>
-  body{font-family:"Malgun Gothic",sans-serif;max-width:620px;margin:0 auto;padding:24px 14px;background:#f5f7fa;color:#1f2937}
+  body{font-family:"Malgun Gothic",sans-serif;max-width:960px;margin:0 auto;padding:24px 14px;background:#f5f7fa;color:#1f2937}
   h1{font-size:21px;margin:0 0 4px} h2{font-size:16px;margin:0 0 10px}
   .card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;margin-top:14px}
   button{padding:8px 16px;border:1px solid #03a04e;border-radius:6px;background:#03a04e;color:#fff;font:inherit;font-weight:bold;cursor:pointer}
   button:disabled{opacity:.5} input{font:inherit;padding:6px 8px;border:1px solid #c5d0e0;border-radius:6px}
-  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-  .tabs button{padding:3px 12px;font-size:13px;border-color:#c5d0e0;border-radius:999px;background:#fff;color:#334155}
-  .tabs button[aria-pressed=true]{background:#1f2937;border-color:#1f2937;color:#fff}
+  #gate{max-width:420px}
+  #inside{display:flex;gap:14px;align-items:flex-start}
+  #inside[hidden]{display:none}
+  #side{flex:none;width:200px;padding:10px} #view{flex:1;min-width:0;min-height:320px}
+  #version{font-size:13px;color:#64748b;border-bottom:1px solid #e2e8f0;padding:2px 6px 10px;margin-bottom:6px}
+  #version b{display:block;font-size:20px;color:#03804e}
+  #menu button{display:block;width:100%;text-align:left;margin-top:2px;border-color:transparent;background:none;color:#334155;font-weight:normal}
+  #menu button[aria-pressed=true]{background:#1f2937;color:#fff;font-weight:bold}
   details{border-top:1px solid #e2e8f0} summary{display:flex;gap:8px;align-items:baseline;padding:9px 2px;cursor:pointer}
-  summary b{flex:none;min-width:62px;font-size:12px;color:#03804e} summary span{flex:1;font-size:14px}
-  summary time{flex:none;font-size:12px;color:#94a3b8}
+  summary span{flex:1;font-size:14px} summary time{flex:none;font-size:12px;color:#94a3b8}
   details div{white-space:pre-wrap;font-size:14px;line-height:1.7;background:#f8fafc;border-radius:6px;padding:10px 12px;margin-bottom:10px}
+  @media (max-width:640px){#inside{display:block} #side{width:auto} #menu{display:flex;flex-wrap:wrap} #menu button{width:auto}}
   .dim{color:#64748b;font-size:14px} .bad{color:#c0262d;font-weight:bold}
 </style>
 </head>
@@ -31,27 +36,26 @@
   <p id="msg" class="bad" role="status"></p>
 </form>
 <div id="inside" hidden>
-  <div class="card">
-    <h2>프로그램 내려받기</h2>
-    <p id="now" class="dim"></p>
-    <form id="get"><p><input id="filePassword" type="password" autocomplete="off" placeholder="파일 암호" aria-label="파일 암호" required> <button id="download">📥 내려받기</button></p><p id="getMsg" class="bad" role="status"></p></form>
-    <ol class="dim">
-      <li>한글(HWP)이 깔린 윈도우 PC가 필요합니다.</li>
-      <li>받은 압축 파일을 <b>모두 풀고</b> <b>설치.bat</b> 을 실행합니다.</li>
-      <li>설치 중에 암호를 물으면 <b>파일 암호</b>를 넣습니다.</li>
-      <li>바탕 화면의 아이콘으로 켭니다.</li>
-    </ol>
-  </div>
-  <div class="card">
-    <h2>게시판</h2>
-    <div id="tabs" class="tabs"></div>
+  <nav id="side" class="card">
+    <div id="version">현재 버전<b id="ver"></b><span id="verDate"></span></div>
+    <div id="menu"></div>
+  </nav>
+  <main id="view" class="card">
+    <h2 id="heading"></h2>
+    <div id="program">
+      <p id="now" class="dim"></p>
+      <form id="get"><p><input id="filePassword" type="password" autocomplete="off" placeholder="파일 암호" aria-label="파일 암호" required> <button id="download">📥 내려받기</button></p><p id="getMsg" class="bad" role="status"></p></form>
+      <ol class="dim">
+        <li>한글(HWP)이 깔린 윈도우 PC가 필요합니다.</li>
+        <li>받은 압축 파일을 <b>모두 풀고</b> <b>설치.bat</b> 을 실행합니다.</li>
+        <li>설치 중에 암호를 물으면 <b>파일 암호</b>를 넣습니다.</li>
+        <li>바탕 화면의 아이콘으로 켭니다.</li>
+      </ol>
+      <p>설치한 PC는 <b>프로그램을 켤 때마다 새 버전을 자동으로 받습니다.</b></p>
+      <p class="dim">점검 원본과 고객 자료는 각 PC와 N 드라이브에만 있고, 이 페이지로 올라오지 않습니다.</p>
+    </div>
     <div id="posts"></div>
-  </div>
-  <div class="card">
-    <h2>자동 업데이트</h2>
-    <p>설치한 PC는 <b>프로그램을 켤 때마다 새 버전을 자동으로 받습니다.</b></p>
-    <p class="dim">점검 자료와 학습한 내용은 각 PC와 N 드라이브에만 있고, 이 페이지로 올라오지 않습니다.</p>
-  </div>
+  </main>
 </div>
 <script>
 const $ = id => document.getElementById(id);
@@ -84,16 +88,26 @@ async function unlock(password, blob) {
 const bytes = text => Uint8Array.from(atob(text), c => c.charCodeAt(0));
 let info;
 
-function board(posts, kind = "전체") {
+// 좌측 메뉴: 첫 칸은 내려받기, 나머지는 게시글 분류
+const HOME = "프로그램 내려받기";
+function board(posts, kind = HOME) {
   const el = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
-  $("tabs").replaceChildren(...["전체", ...new Set(posts.map(p => p.kind))].map(name => {
-    const b = el("button", name);
-    b.type = "button"; b.setAttribute("aria-pressed", name === kind); b.onclick = () => board(posts, name);
+  const kinds = ["안내", "내려받기", "사용법", "버전·기능"];
+  const names = {"내려받기": "설치 방법", "버전·기능": "버전 이력"};
+  const all = [...kinds, ...new Set(posts.map(p => p.kind).filter(k => !kinds.includes(k)))];
+  $("menu").replaceChildren(...[HOME, ...all].map(k => {
+    const b = el("button", names[k] || k);
+    b.type = "button"; b.setAttribute("aria-pressed", k === kind); b.onclick = () => board(posts, k);
     return b;
   }));
-  $("posts").replaceChildren(...posts.filter(p => kind === "전체" || p.kind === kind).map(p => {
+  $("heading").textContent = names[kind] || kind;
+  $("program").hidden = kind !== HOME;
+  let list = posts.filter(p => p.kind === kind);
+  if (kind === "버전·기능") list = [...list].reverse();   // 최신 버전이 위
+  $("posts").replaceChildren(...list.map((p, i) => {
     const item = el("details", ""), head = el("summary", "");
-    head.append(el("b", p.kind), el("span", p.title), el("time", p.date));
+    item.open = i === 0;
+    head.append(el("span", p.title), el("time", p.date));
     item.append(head, el("div", p.body));
     return item;
   }));
@@ -110,6 +124,7 @@ $("gate").onsubmit = async event => {
     const check = bytes(gate.check);
     if (!check.every((b, i) => b === key[i])) { $("msg").textContent = "접속 암호가 맞지 않습니다."; return; }
     info = await get("version.json", "json");
+    $("ver").textContent = info.version; $("verDate").textContent = info.date;
     $("now").textContent = `버전 ${info.version} · ${info.date}${info.notes ? " · " + info.notes : ""}`;
     $("password").value = ""; $("gate").hidden = true; $("inside").hidden = false;
     board(await get("posts.json", "json").catch(() => []));

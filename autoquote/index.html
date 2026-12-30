@@ -28,8 +28,13 @@
   #bar h2{margin:0;font-size:17px} #write{background:#fff;color:#17803a;border-color:#fff;padding:5px 14px;font-size:13px}
   #posts{padding:12px}
   article{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 16px;margin-bottom:10px}
-  article header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid #e2e8f0;padding-bottom:9px}
-  article header b{flex:1;min-width:180px;font-size:16px}
+  details{background:#fff;border-bottom:1px solid #e2e8f0;padding:0 14px}
+  details:first-child{border-radius:10px 10px 0 0} details:last-child{border-radius:0 0 10px 10px;border-bottom:0}
+  summary{display:flex;gap:8px;align-items:center;min-height:42px;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none} summary:hover b{text-decoration:underline}
+  summary b{flex:1;min-width:0;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  summary .badge,summary .meta{white-space:nowrap}
+  details[open] summary{border-bottom:1px solid #e2e8f0} details>.text,details>.files{margin-bottom:12px}
   .badge{font-size:12px;font-weight:bold;color:#17803a;background:#e3f9ea;border-radius:5px;padding:2px 8px}
   .meta{font-size:12px;color:#94a3b8}
   .text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.7;padding-top:9px}
@@ -141,9 +146,9 @@ async function loadRequests() {
 }
 
 function card(p, badge, meta) {
-  const item = el("article"), head = el("header"), title = el("b", p.title), body = el("div", "", "text");
-  if (p.title.includes("★")) title.className = "imp";
-  head.append(el("span", badge, "badge"), title, el("span", meta, "meta"));
+  const item = el("details"), head = el("summary"), title = el("b", p.title), body = el("div", "", "text");
+  if (p.title.includes("★") || p.body.includes("★")) title.className = "imp";   // 접힌 목록에서도 중요 글이 보인다
+  head.append(el("span", badge, "badge"), title, el("span", (p.files?.length ? "📎 " : "") + meta, "meta"));
   for (const line of p.body.split("\n")) {   // ★ 가 든 줄은 중요 변경사항: 색으로 보인다
     if (line.includes("★")) body.append(el("span", line, "imp"));
     else body.append(line + "\n");

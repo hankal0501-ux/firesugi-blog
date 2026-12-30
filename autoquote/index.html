@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- 같은 곳의 gate.json, version.json, package.bin 만 읽는다. 암호는 이 브라우저 안에서만 쓴다 -->
+<!-- 같은 곳의 gate.json, version.json, posts.json, package.bin 만 읽는다. 암호는 이 브라우저 안에서만 쓴다 -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex">
 <title>자동보고서_점검표 및 견적내기</title>
@@ -13,6 +13,13 @@
   .card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;margin-top:14px}
   button{padding:8px 16px;border:1px solid #03a04e;border-radius:6px;background:#03a04e;color:#fff;font:inherit;font-weight:bold;cursor:pointer}
   button:disabled{opacity:.5} input{font:inherit;padding:6px 8px;border:1px solid #c5d0e0;border-radius:6px}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+  .tabs button{padding:3px 12px;font-size:13px;border-color:#c5d0e0;border-radius:999px;background:#fff;color:#334155}
+  .tabs button[aria-pressed=true]{background:#1f2937;border-color:#1f2937;color:#fff}
+  details{border-top:1px solid #e2e8f0} summary{display:flex;gap:8px;align-items:baseline;padding:9px 2px;cursor:pointer}
+  summary b{flex:none;min-width:62px;font-size:12px;color:#03804e} summary span{flex:1;font-size:14px}
+  summary time{flex:none;font-size:12px;color:#94a3b8}
+  details div{white-space:pre-wrap;font-size:14px;line-height:1.7;background:#f8fafc;border-radius:6px;padding:10px 12px;margin-bottom:10px}
   .dim{color:#64748b;font-size:14px} .bad{color:#c0262d;font-weight:bold}
 </style>
 </head>
@@ -34,6 +41,11 @@
       <li>설치 중에 암호를 물으면 <b>파일 암호</b>를 넣습니다.</li>
       <li>바탕 화면의 아이콘으로 켭니다.</li>
     </ol>
+  </div>
+  <div class="card">
+    <h2>게시판</h2>
+    <div id="tabs" class="tabs"></div>
+    <div id="posts"></div>
   </div>
   <div class="card">
     <h2>자동 업데이트</h2>
@@ -72,6 +84,21 @@ async function unlock(password, blob) {
 const bytes = text => Uint8Array.from(atob(text), c => c.charCodeAt(0));
 let info;
 
+function board(posts, kind = "전체") {
+  const el = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
+  $("tabs").replaceChildren(...["전체", ...new Set(posts.map(p => p.kind))].map(name => {
+    const b = el("button", name);
+    b.type = "button"; b.setAttribute("aria-pressed", name === kind); b.onclick = () => board(posts, name);
+    return b;
+  }));
+  $("posts").replaceChildren(...posts.filter(p => kind === "전체" || p.kind === kind).map(p => {
+    const item = el("details", ""), head = el("summary", "");
+    head.append(el("b", p.kind), el("span", p.title), el("time", p.date));
+    item.append(head, el("div", p.body));
+    return item;
+  }));
+}
+
 // 접속 암호가 맞는지만 확인한다. 파일은 파일 암호로만 풀린다
 $("gate").onsubmit = async event => {
   event.preventDefault();
@@ -85,6 +112,7 @@ $("gate").onsubmit = async event => {
     info = await get("version.json", "json");
     $("now").textContent = `버전 ${info.version} · ${info.date}${info.notes ? " · " + info.notes : ""}`;
     $("password").value = ""; $("gate").hidden = true; $("inside").hidden = false;
+    board(await get("posts.json", "json").catch(() => []));
   } catch (error) {
     $("msg").textContent = error.message;
   } finally {

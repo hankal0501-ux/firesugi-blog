@@ -1,6 +1,15 @@
 {
   "giveaways": [
     {
+      "source_site": "청년일보",
+      "title": "\"AI가 만든 게임, 완성도까지 증명하라\"…게임업계, 실전형 인재 확보 경쟁 '후끈'",
+      "category": "공모전",
+      "prize": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TYm1UVmJXOHpkTlh4M0Z2a1VHMFVHZFM5QTRlcDdnVmE1VjB4bGZ6d1JXenZVYU9QenhXTU1CTG9sMDlRbWN6b2d1X1Bvd2dubklqMm1ZMlZ1OXFCVlY5NXk1OVBsRDdaUUE?oc=5",
+      "created_at": "2026-12-29 23:00:02"
+    },
+    {
       "source_site": "뉴시스",
       "title": "축제 플랫폼 '왔쑈', 전국 겨울축제 10곳 선정…5주간 경품 추첨 이벤트",
       "category": "공모전",
@@ -17,19 +26,34 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90ZzA0TmZiNmxHTWtlS2gwdzVTTVAzVktfZ2Q4VHgyQWJGT3VLZWRLYUZ1bnBySTVfWUY3NWhabWZTMjF3ZHdiVWY2MExWSXF5ckJJ?oc=5",
       "created_at": "2026-12-10 07:44:54"
-    },
-    {
-      "source_site": "수산인신문",
-      "title": "건전한 낚시문화 콘텐츠 공모전",
-      "category": "공모전",
-      "prize": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoRXU5ZG5hVGxFN0FzVWxWUXYycHdYMGtQbzh0MmZpNUlTOXdKR1ZCN2o4d3gzZjRzX3dwS3ZEYWdnbllqQncwamhJNVA3LWlIRER0eTQ4cElocnR6VXFIal9lcVd2dlNUYjRsazc3WQ?oc=5",
-      "created_at": "2026-11-30 00:44:00"
     }
   ],
-  "last_updated": "2026-12-29 04:34:08",
+  "last_updated": "2026-12-30 03:14:45",
   "coffee": [
+    {
+      "source_site": "매일경제",
+      "title": "새해 코스피 오를까, 내릴까 … 증시 예측하고 커피쿠폰 받으세요",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xaXEzZG5RdFkwbHliTVIxM2oyUTlQdEdsSDlUaVlqWGdUdWx3eUZxRXZOS1NBclJUd1R4TUVpMGhqOU02V2hrWno2OXlOSGF5YXc?oc=5",
+      "created_at": "2026-12-29 08:15:50"
+    },
+    {
+      "source_site": "뽐뿌 쿠폰·이벤트",
+      "title": "[카카오뱅크] AI 퀴즈",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": "원두",
+      "prize_class": "beans",
+      "period": null,
+      "url": "http://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122505",
+      "created_at": "2026-12-30 03:01:07"
+    },
     {
       "source_site": "와우투데이",
       "title": "투썸플레이스 겨울 딸기 시즌 개막…생딸기 주스·라떼 10% 할인 쿠폰 증정",
@@ -305,33 +329,18 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zOVdRQ0k4YWQ0LXZKaW5yN2VRNXRidkhGOFM5ZGk1X2ktR3pEeVNwVnhURWlHQVF3aEZoZGE4SGdaZW5zRkhLOS05SDE4VU5UV3MzTnI0cV83X1VicTduZXFsRVdSZGpUekE?oc=5",
       "created_at": "2026-12-01 10:20:33"
-    },
-    {
-      "source_site": "네이트뷰",
-      "title": "스타벅스 이벤트 베이커리 키티 겨울 한정 프로모션",
-      "category": "커피",
-      "region": "국내",
-      "brand": "스타벅스",
-      "prize": null,
-      "prize_class": null,
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FNTc5ZkxVYWtwMjNqTnhUWU9uVFNuNE90elBFV1RRRks1dzZNOXhlaG1hZnVMRC1zc2d5OE02dXNNQm1ramFaNEdjX0RDV3d3aGw00gFYQVVfeXFMTi16bGxmUW9Uc1R5SmRpank3SmJLN0lwNmpxNlhEaWpnajVhX3pMMXMtQml1S3FaME1SSjVSVzFFT3VIdUlrV1RNUHJBVlNwVEhuWXd0MDBtZg?oc=5",
-      "created_at": "2026-11-29 06:06:00"
-    },
-    {
-      "source_site": "소비자가 만드는 신문",
-      "title": "이디야커피, 12월부터 멤버십 혜택 개편…푸드 할인쿠폰 신설",
-      "category": "커피",
-      "region": "국내",
-      "brand": "이디야",
-      "prize": null,
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcnhrNDAyalU5bnBrWUNzTF9DZzZlc3h3M0JjX0Vib1p1d0dZZ09lWnVaUEo3WUlBNWNWMlBOLTQ0ZjB2VV9IZkNicmRMWVFtWHpUY244aDJaRUg4S2twTk10N21nTDNab0xnd0dhNFdVMlk?oc=5",
-      "created_at": "2026-11-29 21:10:00"
     }
   ],
   "firelaw": [
+    {
+      "kind": "🚒 소방 법령",
+      "title": "소방시설 안전점검 시기 조정키로 소방방재청, 관련 법령 개정안 입법예고",
+      "detail": "아파트관리신문",
+      "action": "입법예고",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MUWFYdzlERXBydlgtazRWdEIybG5XRkZ5R3ZpdTVfOUV4MmVULWJrM1dDcllvVmtVNDV0MjFWdzJRQVZOR0Vob3NxTEkxQ2tfdWV3RnJpTHlHTG9YREROQ0NtZl9jUzA?oc=5",
+      "site": "gnews_아파트관리신문",
+      "created_at": "2026-12-28 21:59:14"
+    },
     {
       "kind": "🚒 소방 법령",
       "title": "건축내화재 KS 개정…샌드위치패널 두께 다양화·화재안전 기준 강화",
@@ -660,19 +669,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PNGZiR3RWUVo4cUwtbXFmUHRtckF4NVBERjg1Q3NvRV9ScWhNTHFzUUsyeFcxclNKT1FMaTlvTEFPMHkxY0ZJSF9RZTlJUTN3c1Q4czdmVUYzSW5hQ1VBR2ZJa0t2TVXSAWtBVV95cUxOeEgwRGR1c2JtS2dsRlNFalB4bHBCbU00ejhFVGx2VmRCOTlSQUVkT0IwT3ZXM2NwV1MtbDZtRlZncjBOM3hYVUw1Z1A5ZHV1NDNxcTZVd3dQQzVtMmFUaEN1MXBCTjk3bVlLaw?oc=5",
       "site": "gnews_아파트관리신문",
       "created_at": "2026-12-10 16:03:20"
-    },
-    {
-      "kind": "🚒 소방 법령",
-      "title": "소방공무원 임용령 일부개정령안 입법예고",
-      "detail": "대통령령 · 공고 2026-217",
-      "action": "입법예고",
-      "status": "진행",
-      "period": "의견제출 ~2026-12-21",
-      "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89404",
-      "site": "nfa",
-      "source_site": "소방청",
-      "official": true,
-      "created_at": "2026-11-09 09:00:00"
     }
   ]
 }

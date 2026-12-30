@@ -1,7 +1,7 @@
 {
- "version": "3.8",
- "sha256": "d75e3ff56a6a3427192a6b523915681b346a14fe93af40fb2988a7d99acf1a1f",
+ "version": "3.9",
+ "sha256": "9ef9a3167e80f41c11d5612cf58a962cd5fbbf257184d330bd4b06601e38a4fe",
  "date": "2026-12-31",
- "notes": "직원 ID·이름·메일 표시, 틀린 글자·말 안 되는 지적 파란색 검사, 수정 요청 화면 개선",
- "manifest": "b8bf25e2ac07a03b38f83bcebb9f24e3235fd2ae33b1aeb375feb8ac7322693b"
+ "notes": "수정 요청에 접속 암호 입력 없앰, 처음 사용 안내, 같은 사업장 작업 파일이 섞이던 문제 수정",
+ "manifest": "a51415f60871bd9c63423c5f2fba4002a2c0e6b55e6f6ea4b03b6cbf0ef3527d"
 }

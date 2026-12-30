@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- 같은 곳의 gate.json, version.json, posts.json, package.bin 만 읽는다. 암호는 이 브라우저 안에서만 쓴다 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<!-- 같은 곳의 gate.json, version.json, posts.json, board.json, package.bin 을 읽는다. 「개발 요청」 글은 관리자의 구글 저장소(Apps Script)로 주고받는다 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex">
 <title>자동보고서_점검표 및 견적내기</title>
 <style>
@@ -23,12 +23,29 @@
   #version b{display:block;font-size:20px;color:#03804e}
   #menu button{display:block;width:100%;text-align:left;margin-top:2px;border-color:transparent;background:none;color:#334155;font-weight:normal}
   #menu button[aria-pressed=true]{background:#1f2937;color:#fff;font-weight:bold}
-  details{border-top:1px solid #e2e8f0} summary{display:flex;gap:8px;align-items:baseline;padding:9px 2px;cursor:pointer}
-  summary span{flex:1;font-size:14px} summary time{flex:none;font-size:12px;color:#94a3b8}
-  details div{white-space:pre-wrap;font-size:14px;line-height:1.7;background:#f8fafc;border-radius:6px;padding:10px 12px;margin-bottom:10px}
-  @media (max-width:640px){#lower{display:block} #side{width:auto} #menu{display:flex;flex-wrap:wrap} #menu button{width:auto}}
+  #view{padding:0;overflow:hidden;background:#f1f3f6}
+  #bar{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#17a34a;color:#fff;padding:10px 16px;min-height:52px;box-sizing:border-box}
+  #bar h2{margin:0;font-size:17px} #write{background:#fff;color:#17803a;border-color:#fff;padding:5px 14px;font-size:13px}
+  #posts{padding:12px}
+  article{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 16px;margin-bottom:10px}
+  article header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid #e2e8f0;padding-bottom:9px}
+  article header b{flex:1;min-width:180px;font-size:16px}
+  .badge{font-size:12px;font-weight:bold;color:#17803a;background:#e3f9ea;border-radius:5px;padding:2px 8px}
+  .meta{font-size:12px;color:#94a3b8}
+  .text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.7;padding-top:9px}
+  .files{border-top:1px solid #e2e8f0;margin-top:10px;padding-top:8px;font-size:13px}
+  .files button{background:#f8fafc;border-color:#d8e0ea;color:#334155;font-weight:normal;font-size:13px;padding:4px 10px;margin:4px 6px 0 0}
+  .files img{display:block;max-width:100%;border:1px solid #e2e8f0;border-radius:8px;margin-top:8px}
+  #form label{display:block;font-size:13px;font-weight:bold;margin-top:8px}
+  #form input,#form textarea{display:block;width:100%;box-sizing:border-box;margin-top:3px;font-weight:normal}
+  #form textarea{font:inherit;font-size:14px;padding:8px;border:1px solid #c5d0e0;border-radius:6px;min-height:170px}
+  #form .row{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+  #menu button{display:flex;justify-content:space-between;gap:8px}
+  #menu button i{font-style:normal;font-size:12px;background:#e8edf3;color:#475569;border-radius:999px;padding:1px 8px}
+  @media (max-width:640px){#lower{display:block} #side{width:auto} #menu{display:flex;flex-wrap:wrap} #menu button{width:auto} #view{margin-top:14px}}
   dialog{border:1px solid #c5d0e0;border-radius:12px;padding:6px 20px;min-width:260px} dialog::backdrop{background:#0006}
-  #cancel{background:#fff;border-color:#c5d0e0;color:#334155}
+  #cancel,#cancel2{background:#fff;border-color:#c5d0e0;color:#334155}
+  .imp{display:block;color:#c0262d;font-weight:bold;background:#fdecec;border-left:4px solid #c0262d;border-radius:4px;padding:1px 8px}
   .dim{color:#64748b;font-size:14px} .bad{color:#c0262d;font-weight:bold}
 </style>
 </head>
@@ -67,7 +84,7 @@
     <div id="menu"></div>
   </nav>
   <main id="view" class="card">
-    <h2 id="heading"></h2>
+    <div id="bar"><h2 id="heading"></h2><button id="write" type="button" hidden>✏️ 새 글쓰기</button></div>
     <div id="posts"></div>
   </main>
   </div>
@@ -103,28 +120,123 @@ async function unlock(password, blob) {
 const bytes = text => Uint8Array.from(atob(text), c => c.charCodeAt(0));
 let info;
 
-// 좌측 메뉴는 게시글 분류. 고른 분류의 글을 모두 펼쳐 보인다
-function board(posts, kind = "안내") {
-  const el = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
-  const kinds = ["안내", "내려받기", "사용법", "버전·기능"];
+// ── 게시판: 관리자가 올린 글(posts.json)과, 누구나 쓰는 「개발 요청」(구글 저장소) ──
+const ASK = "개발 요청";
+const TEMPLATE = "■ 어느 화면에서:\n\n■ 지금은 어떻게 되는지:\n\n■ 이렇게 되면 좋겠습니다:\n";
+const el = (tag, text = "", cls = "") => Object.assign(document.createElement(tag), {textContent: text, className: cls});
+let posts = [], requests = null, problem = "", store = "", pass = "", kind = "안내";
+
+async function call(action, data = {}) {
+  // Content-Type 을 지정하지 않아야 구글 저장소가 받는다
+  const r = await fetch(store, {method: "POST", body: JSON.stringify({key: pass, action, ...data})});
+  const d = await r.json();
+  if (d.error) throw new Error(d.error);
+  return d;
+}
+
+async function loadRequests() {
+  if (!store) { problem = "저장소 연결 전입니다. 관리자가 연결하면 글을 쓸 수 있습니다."; return; }
+  try { requests = (await call("list")).posts; problem = ""; }
+  catch (error) { problem = "개발 요청 글을 불러오지 못했습니다: " + error.message; }
+}
+
+function card(p, badge, meta) {
+  const item = el("article"), head = el("header"), title = el("b", p.title), body = el("div", "", "text");
+  if (p.title.includes("★")) title.className = "imp";
+  head.append(el("span", badge, "badge"), title, el("span", meta, "meta"));
+  for (const line of p.body.split("\n")) {   // ★ 가 든 줄은 중요 변경사항: 색으로 보인다
+    if (line.includes("★")) body.append(el("span", line, "imp"));
+    else body.append(line + "\n");
+  }
+  item.append(head, body);
+  if (p.files?.length) item.append(attachments(p.files));
+  return item;
+}
+
+function attachments(files) {
+  const box = el("div", "📎 첨부파일", "files"), row = el("div");
+  box.append(row);
+  for (const f of files) {
+    const b = el("button", `📎 ${f.name} (${Math.max(1, Math.round(f.size / 1024))} KB)`);
+    b.type = "button";
+    b.onclick = async () => {
+      b.disabled = true;
+      try {
+        const d = await call("file", {id: f.id});
+        const picture = /^image\/(png|jpe?g|gif|webp)$/.test(d.type);
+        const url = URL.createObjectURL(new Blob([bytes(d.data)], {type: picture ? d.type : "application/octet-stream"}));
+        if (picture) box.append(Object.assign(el("img"), {src: url, alt: f.name}));
+        else Object.assign(el("a"), {href: url, download: f.name}).click();
+      } catch (error) { alert(error.message); b.disabled = false; }
+    };
+    row.append(b);
+  }
+  return box;
+}
+
+const base64 = file => new Promise((done, fail) => {
+  const reader = new FileReader();
+  reader.onload = () => done(reader.result.split(",")[1] || "");
+  reader.onerror = () => fail(new Error("파일을 읽지 못했습니다: " + file.name));
+  reader.readAsDataURL(file);
+});
+
+function writeForm() {
+  const form = el("form"), box = el("article");
+  form.id = "form";
+  const field = (label, input) => { const l = el("label", label); l.append(input); form.append(l); return input; };
+  const title = field("제목", Object.assign(el("input"), {required: true, maxLength: 100}));
+  const name = field("이름", Object.assign(el("input"), {required: true, maxLength: 20}));
+  const body = field("내용", Object.assign(el("textarea"), {required: true, maxLength: 4000, value: TEMPLATE}));
+  const files = field("사진·파일 (5개까지, 모두 합해 10MB 까지)", Object.assign(el("input"), {type: "file", multiple: true}));
+  const row = el("div", "", "row"), send = el("button", "올리기"), cancel = el("button", "취소"), state = el("span", "", "bad");
+  cancel.type = "button"; cancel.id = "cancel2"; cancel.onclick = () => board(ASK);
+  row.append(send, cancel, state);
+  form.append(el("p", "고객 이름·주소 같은 개인 정보는 적거나 첨부하지 마세요.", "dim"), row);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    const chosen = [...files.files];
+    if (chosen.length > 5 || chosen.reduce((n, f) => n + f.size, 0) > 10 * 1024 * 1024) { state.textContent = "파일은 5개, 합해 10MB 까지입니다."; return; }
+    send.disabled = true; state.textContent = "올리는 중…";
+    try {
+      const attached = [];
+      for (const f of chosen) attached.push({name: f.name, type: f.type, data: await base64(f)});
+      await call("add", {title: title.value, name: name.value, body: body.value, files: attached});
+      await loadRequests();
+      board(ASK);
+    } catch (error) { state.textContent = "올리지 못했습니다: " + error.message; send.disabled = false; }
+  };
+  box.append(form);
+  return box;
+}
+
+// 좌측은 분류, 우측은 고른 분류의 글
+function board(next = kind) {
+  kind = next;
   const names = {"내려받기": "설치 방법", "버전·기능": "버전 이력"};
-  const all = [...kinds, ...new Set(posts.map(p => p.kind).filter(k => !kinds.includes(k)))];
+  const kinds = ["안내", "내려받기", "사용법", "버전·기능"];
+  const all = [...kinds, ...new Set(posts.map(p => p.kind).filter(k => !kinds.includes(k))), ASK];
   $("menu").replaceChildren(...all.map(k => {
-    const b = el("button", names[k] || k);
-    b.type = "button"; b.setAttribute("aria-pressed", k === kind); b.onclick = () => board(posts, k);
+    const b = el("button", ""), count = k === ASK ? requests?.length : posts.filter(p => p.kind === k).length;
+    b.type = "button"; b.setAttribute("aria-pressed", k === kind); b.onclick = () => board(k);
+    b.append(el("span", names[k] || k));
+    if (count !== undefined) b.append(el("i", count));
     return b;
   }));
   $("heading").textContent = names[kind] || kind;
+  $("write").hidden = kind !== ASK || !store;
+  if (kind === ASK) {
+    const list = (requests || []).map(p => card(p, "기능요청", `${p.name} · ${p.date}`));
+    if (problem) list.unshift(el("article", problem, "bad"));
+    else if (!list.length) list.push(el("article", "아직 올라온 요청이 없습니다. 「새 글쓰기」로 남겨 주세요.", "dim"));
+    $("posts").replaceChildren(...list);
+    return;
+  }
   let list = posts.filter(p => p.kind === kind);
   if (kind === "버전·기능") list = [...list].reverse();   // 최신 버전이 위
-  $("posts").replaceChildren(...list.map(p => {
-    const item = el("details", ""), head = el("summary", "");
-    item.open = true;
-    head.append(el("span", p.title), el("time", p.date));
-    item.append(head, el("div", p.body));
-    return item;
-  }));
+  $("posts").replaceChildren(...list.map(p => card(p, names[kind] || kind, p.date)));
 }
+$("write").onclick = () => { $("posts").prepend(writeForm()); $("write").hidden = true; };
 
 // 접속 암호가 맞는지만 확인한다. 파일은 파일 암호로만 풀린다
 $("gate").onsubmit = async event => {
@@ -139,9 +251,13 @@ $("gate").onsubmit = async event => {
     info = await get("version.json", "json");
     $("ver").textContent = info.version; $("verDate").textContent = info.date;
     $("now").textContent = `버전 ${info.version} · ${info.date}${info.notes ? " · " + info.notes : ""}`;
+    pass = $("password").value;   // 「개발 요청」 저장소도 접속 암호로 확인한다
     $("password").value = ""; $("gate").hidden = true; $("inside").hidden = false;
-    board(await get("posts.json", "json").catch(() => []));
+    posts = await get("posts.json", "json").catch(() => []);
+    store = (await get("board.json", "json").catch(() => ({}))).url || "";
+    board();
     $("side").style.setProperty("--top", $("top").offsetHeight + 8 + "px");
+    loadRequests().then(() => board());
   } catch (error) {
     $("msg").textContent = error.message;
   } finally {

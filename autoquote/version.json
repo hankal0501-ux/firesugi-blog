@@ -1,7 +1,7 @@
 {
- "version": "3.7",
- "sha256": "ec5b7ae0c938ad4bedff12b4da1820274f31730b148f26db078f8f40be33d76d",
+ "version": "3.8",
+ "sha256": "d75e3ff56a6a3427192a6b523915681b346a14fe93af40fb2988a7d99acf1a1f",
  "date": "2026-12-31",
- "notes": "직원·관리자 PC 표시, 수정 요청, 낮·밤 12시 자동 갱신, 재검토 목록, 게시판 비밀글, 사용자 현황",
- "manifest": "c0b7db4e6c01d81dac75d455bcfe55f6b7f7f02a750c7ed247c210245b21f5f4"
+ "notes": "직원 ID·이름·메일 표시, 틀린 글자·말 안 되는 지적 파란색 검사, 수정 요청 화면 개선",
+ "manifest": "b8bf25e2ac07a03b38f83bcebb9f24e3235fd2ae33b1aeb375feb8ac7322693b"
 }

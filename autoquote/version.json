@@ -1,7 +1,7 @@
 {
- "version": "3.6",
- "sha256": "f0f31efa88a46d023a729ef3c042b899a312e1fcf118f3c976e9178e543c9abd",
- "date": "2026-12-30",
- "notes": "설치한 프로그램은 8795번 사용, 내려받기 누르면 암호 창",
- "manifest": "0a86dc5fc7dcbbfe8ada9e5c60c228edc3b71fc8855d32b055262a7626190ae6"
+ "version": "3.7",
+ "sha256": "ec5b7ae0c938ad4bedff12b4da1820274f31730b148f26db078f8f40be33d76d",
+ "date": "2026-12-31",
+ "notes": "직원·관리자 PC 표시, 수정 요청, 낮·밤 12시 자동 갱신, 재검토 목록, 게시판 비밀글, 사용자 현황",
+ "manifest": "c0b7db4e6c01d81dac75d455bcfe55f6b7f7f02a750c7ed247c210245b21f5f4"
 }

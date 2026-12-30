@@ -45,6 +45,12 @@
   #form input,#form textarea{display:block;width:100%;box-sizing:border-box;margin-top:3px;font-weight:normal}
   #form textarea{font:inherit;font-size:14px;padding:8px;border:1px solid #c5d0e0;border-radius:6px;min-height:170px}
   #form .row{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+  #form .choice label{display:flex;gap:4px;align-items:center;margin:0;cursor:pointer}
+  #form .choice input{display:inline-block;width:auto;margin:0}
+  #form .choice input[type=password]{padding:4px 8px} #form .choice input[hidden]{display:none}
+  .lock{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 0}
+  .scroll{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}
+  th,td{border-bottom:1px solid #e2e8f0;padding:6px 8px;text-align:left;white-space:nowrap} th{background:#f8fafc}
   #menu button{display:flex;justify-content:space-between;gap:8px}
   #menu button i{font-style:normal;font-size:12px;background:#e8edf3;color:#475569;border-radius:999px;padding:1px 8px}
   @media (max-width:640px){#lower{display:block} #side{width:auto} #menu{display:flex;flex-wrap:wrap} #menu button{width:auto} #view{margin-top:14px}}
@@ -68,6 +74,12 @@
       <p><button id="download" type="button">📥 내려받기</button> <span id="done" class="dim" role="status"></span></p>
     <dialog id="ask">
       <form id="get">
+        <div id="who" hidden>
+          <p><b>받는 사람</b></p>
+          <p><input id="userName" maxlength="20" placeholder="이름" aria-label="이름"></p>
+          <p><input id="userMail" type="email" maxlength="60" placeholder="메일 주소" aria-label="메일 주소"></p>
+          <p class="dim">이름과 메일은 관리자 저장소에만 기록됩니다.</p>
+        </div>
         <p><b>파일 암호를 넣어 주세요</b></p>
         <p><input id="filePassword" type="password" autocomplete="off" aria-label="파일 암호" required></p>
         <p id="getMsg" class="bad" role="status"></p>
@@ -127,9 +139,10 @@ let info;
 
 // ── 게시판: 관리자가 올린 글(posts.json)과, 누구나 쓰는 「개발 요청」(구글 저장소) ──
 const ASK = "개발 요청";
+const USERS = "사용자 현황";
 const TEMPLATE = "■ 어느 화면에서:\n\n■ 지금은 어떻게 되는지:\n\n■ 이렇게 되면 좋겠습니다:\n";
 const el = (tag, text = "", cls = "") => Object.assign(document.createElement(tag), {textContent: text, className: cls});
-let posts = [], requests = null, problem = "", store = "", pass = "", kind = "안내";
+let posts = [], requests = null, canSecret = false, problem = "", store = "", pass = "", kind = "안내";
 
 async function call(action, data = {}) {
   // Content-Type 을 지정하지 않아야 구글 저장소가 받는다
@@ -141,7 +154,7 @@ async function call(action, data = {}) {
 
 async function loadRequests() {
   if (!store) { problem = "저장소 연결 전입니다. 관리자가 연결하면 글을 쓸 수 있습니다."; return; }
-  try { requests = (await call("list")).posts; problem = ""; }
+  try { const d = await call("list"); requests = d.posts; canSecret = !!d.secret; problem = ""; }
   catch (error) { problem = "개발 요청 글을 불러오지 못했습니다: " + error.message; }
 }
 
@@ -155,6 +168,25 @@ function card(p, badge, meta) {
   }
   item.append(head, body);
   if (p.files?.length) item.append(attachments(p.files));
+  return item;
+}
+
+// 비밀글: 비밀번호가 맞아야 저장소가 내용을 보내 준다
+function locked(p, meta) {
+  const item = el("details"), head = el("summary"), form = el("form", "", "lock"), ok = el("button", "열기"), state = el("span", "", "bad");
+  const pw = Object.assign(el("input"), {type: "password", required: true, placeholder: "글 비밀번호", autocomplete: "new-password"});
+  pw.setAttribute("aria-label", "글 비밀번호");
+  head.append(el("span", "비밀", "badge"), el("b", "🔒 비밀글입니다"), el("span", meta, "meta"));
+  form.append(pw, ok, state);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    ok.disabled = true; state.textContent = "확인 중…";
+    try {
+      const full = card((await call("open", {id: p.id, pw: pw.value})).post, "비밀", meta);
+      full.open = true; item.replaceWith(full);
+    } catch (error) { state.textContent = error.message; ok.disabled = false; }
+  };
+  item.append(head, form);
   return item;
 }
 
@@ -191,9 +223,19 @@ function writeForm() {
   form.id = "form";
   const field = (label, input) => { const l = el("label", label); l.append(input); form.append(l); return input; };
   const title = field("제목", Object.assign(el("input"), {required: true, maxLength: 100}));
-  const name = field("이름", Object.assign(el("input"), {required: true, maxLength: 20}));
+  const name = field("글쓴이 이름", Object.assign(el("input"), {required: true, maxLength: 20}));
   const body = field("내용", Object.assign(el("textarea"), {required: true, maxLength: 4000, value: TEMPLATE}));
   const files = field("사진·파일 (5개까지, 모두 합해 10MB 까지)", Object.assign(el("input"), {type: "file", multiple: true}));
+  const choice = el("div", "", "row choice"), secretPw = Object.assign(el("input"), {type: "password", minLength: 4, maxLength: 20, placeholder: "글 비밀번호 (4자 이상)", autocomplete: "new-password", hidden: true, disabled: true});
+  secretPw.setAttribute("aria-label", "글 비밀번호");
+  const radios = ["공개", "비밀"].map(text => {
+    const l = el("label"), r = Object.assign(el("input"), {type: "radio", name: "open", checked: text === "공개"});
+    r.onchange = () => { const s = radios[1].checked; secretPw.hidden = secretPw.disabled = !s; secretPw.required = s; };
+    l.append(r, text); choice.append(l);
+    return r;
+  });
+  choice.append(secretPw);
+  if (canSecret) form.append(choice);
   const row = el("div", "", "row"), send = el("button", "올리기"), cancel = el("button", "취소"), state = el("span", "", "bad");
   cancel.type = "button"; cancel.id = "cancel2"; cancel.onclick = () => board(ASK);
   row.append(send, cancel, state);
@@ -206,7 +248,7 @@ function writeForm() {
     try {
       const attached = [];
       for (const f of chosen) attached.push({name: f.name, type: f.type, data: await base64(f)});
-      await call("add", {title: title.value, name: name.value, body: body.value, files: attached});
+      await call("add", {title: title.value, name: name.value, body: body.value, files: attached, secret: radios[1].checked, pw: radios[1].checked ? secretPw.value : ""});
       await loadRequests();
       board(ASK);
     } catch (error) { state.textContent = "올리지 못했습니다: " + error.message; send.disabled = false; }
@@ -215,14 +257,49 @@ function writeForm() {
   return box;
 }
 
+// 사용자 현황: 누가 어느 버전을 받았는지. 관리자 암호로만 열린다
+function usersBox() {
+  const box = el("article"), form = el("form", "", "lock"), ok = el("button", "보기"), state = el("span", "", "bad");
+  const pw = Object.assign(el("input"), {type: "password", required: true, placeholder: "관리자 암호", autocomplete: "new-password"});
+  pw.setAttribute("aria-label", "관리자 암호");
+  form.append(pw, ok, state);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    ok.disabled = true; state.textContent = "확인 중…";
+    try { box.replaceChildren(...usersTable((await call("users", {admin: pw.value})).records)); }
+    catch (error) { state.textContent = error.message; ok.disabled = false; }
+  };
+  box.append(el("div", "누가 언제 어느 버전을 내려받았는지 봅니다.", "dim"), form);
+  return box;
+}
+
+function usersTable(records) {   // records 는 새 것이 위. 메일이 같으면 같은 사람
+  const people = new Map();
+  for (const r of records) {
+    const key = r.mail.toLowerCase();
+    if (!people.has(key)) people.set(key, {...r, count: 0});
+    people.get(key).count++;
+  }
+  if (!people.size) return [el("div", "아직 내려받은 기록이 없습니다.", "dim")];
+  const table = el("table"), row = (tag, cells) => { const tr = el("tr"); tr.append(...cells.map(c => el(tag, c))); table.append(tr); return tr; };
+  row("th", ["이름", "메일", "받은 버전", "마지막 받은 날", "횟수"]);
+  for (const p of people.values()) {
+    const tr = row("td", [p.name, p.mail, p.version, p.date, String(p.count)]);
+    if (p.version !== info.version) tr.children[2].className = "bad";
+  }
+  const wrap = el("div", "", "scroll"); wrap.append(table);
+  return [el("b", `${people.size}명 · 현재 버전 ${info.version}`), wrap,
+    el("div", "프로그램 안의 「갱신하기」로 올린 버전은 여기에 반영되지 않습니다.", "dim")];
+}
+
 // 좌측은 분류, 우측은 고른 분류의 글
 function board(next = kind) {
   kind = next;
   const names = {"내려받기": "설치 방법", "버전·기능": "버전 이력"};
   const kinds = ["안내", "내려받기", "사용법", "버전·기능"];
-  const all = [...kinds, ...new Set(posts.map(p => p.kind).filter(k => !kinds.includes(k))), ASK];
+  const all = [...kinds, ...new Set(posts.map(p => p.kind).filter(k => !kinds.includes(k))), ASK, ...(canSecret ? [USERS] : [])];
   $("menu").replaceChildren(...all.map(k => {
-    const b = el("button", ""), count = k === ASK ? requests?.length : posts.filter(p => p.kind === k).length;
+    const b = el("button", ""), count = k === USERS ? undefined : k === ASK ? requests?.length : posts.filter(p => p.kind === k).length;
     b.type = "button"; b.setAttribute("aria-pressed", k === kind); b.onclick = () => board(k);
     b.append(el("span", names[k] || k));
     if (count !== undefined) b.append(el("i", count));
@@ -230,8 +307,9 @@ function board(next = kind) {
   }));
   $("heading").textContent = names[kind] || kind;
   $("write").hidden = kind !== ASK || !store;
+  if (kind === USERS) { $("posts").replaceChildren(usersBox()); return; }
   if (kind === ASK) {
-    const list = (requests || []).map(p => card(p, "기능요청", `${p.name} · ${p.date}`));
+    const list = (requests || []).map(p => p.secret ? locked(p, `글쓴이 ${p.name} · ${p.date}`) : card(p, "기능요청", `글쓴이 ${p.name} · ${p.date}`));
     if (problem) list.unshift(el("article", problem, "bad"));
     else if (!list.length) list.push(el("article", "아직 올라온 요청이 없습니다. 「새 글쓰기」로 남겨 주세요.", "dim"));
     $("posts").replaceChildren(...list);
@@ -272,7 +350,9 @@ $("gate").onsubmit = async event => {
 
 $("download").onclick = () => {
   $("filePassword").value = ""; $("getMsg").textContent = ""; $("done").textContent = "";
-  $("ask").showModal(); $("filePassword").focus();
+  // 저장소가 기록을 받을 수 있을 때만 이름·메일을 묻는다
+  $("who").hidden = !canSecret; $("userName").required = $("userMail").required = canSecret;
+  $("ask").showModal(); $(canSecret ? "userName" : "filePassword").focus();
 };
 $("cancel").onclick = () => $("ask").close();
 
@@ -286,6 +366,8 @@ $("get").onsubmit = async event => {
     Object.assign(document.createElement("a"), {href: url, download: `자동보고서_점검표 및 견적내기_${info.version}.zip`}).click();
     $("filePassword").value = ""; $("getMsg").textContent = ""; $("ask").close();
     $("done").textContent = "내려받기를 시작했습니다. 다운로드 폴더를 확인하세요.";
+    if (canSecret) call("down", {name: $("userName").value, mail: $("userMail").value, version: info.version})
+      .catch(() => { $("done").textContent += " (받은 사람 기록은 남기지 못했습니다.)"; });
   } catch (error) {
     $("getMsg").textContent = error.message;
   } finally {

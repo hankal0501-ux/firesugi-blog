@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- 이 페이지는 고른 폴더의 내용을 어디로도 보내지 않는다(connect-src 'none'). lock.js 는 배포\암호설정.py 가 만든다 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>자동 보고서·점검표 및 견적 만들기</title>
+<style>
+  body{font-family:"Malgun Gothic",sans-serif;max-width:860px;margin:0 auto;padding:20px 14px;background:#f5f7fa;color:#1f2937}
+  h1{font-size:22px;margin:0 0 4px} h2{font-size:16px;margin:0 0 10px}
+  a{color:#0a7d3f}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;margin-top:14px}
+  button{padding:6px 14px;border:1px solid #c5d0e0;border-radius:6px;background:#fff;cursor:pointer;font:inherit}
+  button.main{background:#03a04e;border-color:#03a04e;color:#fff;font-weight:bold}
+  table{width:100%;border-collapse:collapse;font-size:14px} td,th{border-bottom:1px solid #eef2f7;padding:7px 6px;text-align:left}
+  textarea{width:100%;box-sizing:border-box;font:inherit;padding:8px;border:1px solid #c5d0e0;border-radius:6px}
+  details{border-bottom:1px solid #eef2f7;padding:8px 0} summary{cursor:pointer;font-size:14px}
+  pre{white-space:pre-wrap;background:#f8fafc;padding:10px;border-radius:6px;font-size:13px}
+  select,input{font:inherit;padding:4px 6px;border:1px solid #c5d0e0;border-radius:6px}
+  .dim{color:#64748b;font-size:13px} .bad{color:#c0262d;font-weight:bold} .good{color:#0a7d3f;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>자동 보고서·점검표 및 견적 만들기</h1>
+<form id="gate" class="card">
+  <h2>암호를 넣어 주세요</h2>
+  <p><input id="password" type="password" autocomplete="current-password" aria-label="암호" required> <button class="main">입장</button></p>
+  <p id="gateMsg" class="bad" role="status"></p>
+</form>
+<div id="inside" hidden>
+<div class="card">
+  <h2>프로그램 내려받기</h2>
+  <p><a id="download" target="_blank" rel="noopener noreferrer"><button type="button" class="main">📥 내려받기 (네이버 MYBOX)</button></a></p>
+  <ol class="dim"><li>한글(HWP)이 깔린 윈도우 PC가 필요합니다.</li><li>내려받은 뒤 <b>최신버전</b> 폴더의 <b>설치.bat</b> 을 실행합니다.</li><li>설치되면 바탕 화면의 「자동견적서」로 켭니다.</li></ol>
+</div>
+<div class="card">
+  <h2>자동 업데이트</h2>
+  <p>MYBOX 를 PC 드라이브로 연결하고, 초대받은 「자동견적서」 폴더에서 설치한 PC는 <b>프로그램을 켤 때마다 새 버전을 자동으로 받습니다.</b></p>
+  <p class="dim">링크로만 내려받은 PC는 새 버전을 다시 내려받아 설치합니다.</p>
+</div>
+<details class="card"><summary><b>관리 (메인 PC)</b> — 버전 되돌리기·오류 신고</summary>
+<p class="dim">저장소는 N 드라이브의 「자동견적서」 폴더입니다. 폴더를 고르면 이 PC 안에서만 읽고 고치며, 인터넷으로 보내지 않습니다. PC의 Edge·Chrome에서 사용하세요.</p>
+<p><button id="pick" class="main">📂 「자동견적서」 폴더 열기</button> <button id="again" hidden>지난번 폴더 다시 열기</button> <button id="reload" hidden>새로 고침</button></p>
+<p id="msg" role="status"></p>
+<div id="body" hidden>
+  <div class="card">
+    <h2>지금 배포 중인 버전</h2>
+    <p id="now"></p>
+    <textarea id="notes" rows="2" aria-label="바뀐 점"></textarea>
+    <p><button id="saveNotes">바뀐 점 저장</button></p>
+  </div>
+  <div class="card"><h2>버전 목록</h2><table><thead><tr><th>버전</th><th>올린 날</th><th>크기</th><th></th></tr></thead><tbody id="versions"></tbody></table>
+    <p class="dim">새 버전 올리기는 메인 PC에서 <code>python 배포\올리기.py "바뀐 점"</code> 으로 합니다.</p></div>
+  <div class="card"><h2>오류 신고 <span id="count" class="dim"></span></h2><div id="bugs"></div></div>
+</div>
+</details>
+</div>
+<script src="lock.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const make = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children); return e; };
+let root, info;
+const say = (text, bad) => { $("msg").textContent = text; $("msg").className = bad ? "bad" : "good"; };
+const number = v => (v.match(/\d+/g) || [0]).map(Number);
+const newer = (a, b) => { const x = number(a), y = number(b); for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); return 0; };
+const dir = (name, create) => root.getDirectoryHandle(name, {create});
+const read = async (folder, name) => (await (await folder.getFileHandle(name)).getFile());
+async function write(folder, name, data) {
+  const w = await (await folder.getFileHandle(name, {create: true})).createWritable();
+  await w.write(data); await w.close();
+}
+async function json(folder, name, empty) {
+  try { return JSON.parse((await (await read(folder, name)).text()).replace(/^\uFEFF/, "")); }
+  catch (e) { if (empty !== undefined && e.name === "NotFoundError") return empty; throw e; }
+}
+const sha = async file => [...new Uint8Array(await crypto.subtle.digest("SHA-256", await file.arrayBuffer()))].map(b => b.toString(16).padStart(2, "0")).join("");
+async function zips(folder) {
+  const list = [];
+  for await (const [name, handle] of folder.entries()) {
+    const m = handle.kind === "file" && name.match(/^자동견적서_([\d.]+)\.zip$/);
+    if (m) list.push({name, version: m[1], file: await handle.getFile(), folder});
+  }
+  return list;
+}
+
+async function show() {
+  const latest = await dir("최신버전"), old = await dir("이전버전", true);
+  info = await json(latest, "version.json");
+  let whole = false;
+  try { whole = await sha(await read(latest, info.file)) === info.sha256; } catch {}
+  $("now").replaceChildren(make("b", {textContent: info.version}), ` · ${info.date}${info.rollback ? " · 되돌린 버전" : ""} · `,
+    make("span", {className: whole ? "good" : "bad", textContent: whole ? "파일 정상" : "파일이 없거나 손상됨"}));
+  $("notes").value = info.notes || "";
+  const list = [...await zips(latest), ...await zips(old)].sort((a, b) => newer(b.version, a.version));
+  $("versions").replaceChildren(...list.map(v => {
+    const current = v.name === info.file;
+    const button = current ? make("span", {className: "good", textContent: "배포 중"}) : make("button", {textContent: "이 버전으로 되돌리기", onclick: () => run(() => rollback(v))});
+    return make("tr", {}, make("td", {textContent: v.version}), make("td", {textContent: new Date(v.file.lastModified).toLocaleString("ko-KR")}),
+      make("td", {textContent: Math.round(v.file.size / 1024) + " KB"}), make("td", {}, button));
+  }));
+  await bugs();
+  $("body").hidden = false; $("reload").hidden = false;
+}
+
+async function rollback(v) {
+  if (!confirm(`직원 PC가 다음에 켤 때 ${v.version} 버전을 받게 됩니다. 되돌릴까요?`)) return;
+  const latest = await dir("최신버전"), old = await dir("이전버전", true);
+  const data = await (await read(v.folder, v.name)).arrayBuffer();
+  await write(latest, v.name, data);
+  // 지금 버전들은 이전버전으로 옮긴 뒤, version.json 을 마지막에 쓴다
+  for (const other of await zips(latest)) if (other.name !== v.name) await write(old, other.name, await other.file.arrayBuffer());
+  const next = {version: v.version, file: v.name, sha256: await sha(await read(latest, v.name)), date: new Date().toLocaleDateString("sv-SE"),
+    notes: `${v.version} 버전으로 되돌림`, rollback: true};
+  await write(latest, "version.json", JSON.stringify(next, null, 1));
+  for (const other of await zips(latest)) if (other.name !== v.name) await latest.removeEntry(other.name);
+  try { await old.removeEntry(v.name); } catch {}
+  await show(); say(`${v.version} 버전으로 되돌렸습니다.`);
+}
+
+async function bugs() {
+  const folder = await dir("오류신고", true);
+  const states = await json(folder, "처리상태.json", {});
+  const names = [];
+  for await (const [name, handle] of folder.entries()) if (handle.kind === "file" && name.endsWith(".txt")) names.push(name);
+  names.sort().reverse();
+  $("count").textContent = `${names.length}건 · 남은 것 ${names.filter(n => states[n]?.state !== "고침").length}건`;
+  $("bugs").replaceChildren(...await Promise.all(names.map(async name => {
+    const text = await (await read(folder, name)).text();
+    const saved = states[name] || {state: "접수", fixed: ""};
+    const first = (text.split("[설명]")[1] || text).trim().split("\n")[0];
+    const state = make("select", {}, ...["접수", "확인 중", "고침"].map(s => make("option", {textContent: s, selected: s === saved.state})));
+    const fixed = make("input", {value: saved.fixed, placeholder: "고친 버전", size: 8});
+    const save = () => run(async () => {
+      const all = await json(folder, "처리상태.json", {});
+      all[name] = {state: state.value, fixed: fixed.value.trim()};
+      await write(folder, "처리상태.json", JSON.stringify(all, null, 1));
+      await bugs(); say("처리 상태를 저장했습니다.");
+    });
+    state.onchange = fixed.onchange = save;
+    return make("details", {}, make("summary", {textContent: `[${saved.state}] ${name.slice(0, 8)} · ${first.slice(0, 60)}`}),
+      make("pre", {textContent: text}), make("p", {}, state, " ", fixed));
+  })));
+  if (!names.length) $("bugs").textContent = "신고가 없습니다.";
+}
+
+async function run(job) {
+  try { await job(); } catch (e) { say("하지 못했습니다: " + (e.name === "NotFoundError" ? "폴더나 파일이 없습니다" : e.message), true); }
+}
+
+// 고른 폴더를 기억해 다음에는 권한 확인만 한다
+const store = mode => new Promise((ok, no) => { const r = indexedDB.open("autoquote", 1); r.onupgradeneeded = () => r.result.createObjectStore("h");
+  r.onsuccess = () => ok(r.result.transaction("h", mode).objectStore("h")); r.onerror = () => no(r.error); });
+const done = request => new Promise((ok, no) => { request.onsuccess = () => ok(request.result); request.onerror = () => no(request.error); });
+
+async function open(handle) {
+  try { await handle.getDirectoryHandle("최신버전"); } catch { return say("「자동견적서」 폴더를 고르세요. 안에 「최신버전」 폴더가 있어야 합니다.", true); }
+  root = handle; say("");
+  await show();
+}
+
+$("pick").onclick = () => run(async () => {
+  if (!window.showDirectoryPicker) return say("이 브라우저에서는 폴더를 열 수 없습니다. PC의 Edge 또는 Chrome에서 여세요.", true);
+  let handle;
+  try { handle = await showDirectoryPicker({mode: "readwrite"}); } catch (e) { if (e.name === "AbortError") return; throw e; }
+  await open(handle);
+  if (root) { try { await done((await store("readwrite")).put(handle, "folder")); } catch {} }
+});
+$("reload").onclick = () => run(show);
+$("saveNotes").onclick = () => run(async () => {
+  const latest = await dir("최신버전");
+  const now = await json(latest, "version.json");
+  now.notes = $("notes").value.trim();
+  await write(latest, "version.json", JSON.stringify(now, null, 1));
+  say("바뀐 점을 저장했습니다.");
+});
+// 암호가 맞아야 공유 링크가 풀린다
+const bytes = text => Uint8Array.from(atob(text), c => c.charCodeAt(0));
+async function unlock(password, lock) {
+  const data = bytes(lock.data), check = bytes(lock.check);
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
+  const key = new Uint8Array(await crypto.subtle.deriveBits({name: "PBKDF2", hash: "SHA-256", salt: bytes(lock.salt), iterations: lock.rounds}, base, (32 + data.length) * 8));
+  if (!check.every((b, i) => b === key[i])) return null;
+  return new TextDecoder().decode(data.map((b, i) => b ^ key[32 + i]));
+}
+if (!LOCK) { $("gateMsg").textContent = "아직 암호가 설정되지 않았습니다."; $("gate").querySelector("button").disabled = true; }
+$("gate").onsubmit = async event => {
+  event.preventDefault();
+  $("gateMsg").textContent = "확인 중…";
+  const link = await unlock($("password").value, LOCK);
+  if (!link || !link.startsWith("https://")) return $("gateMsg").textContent = "암호가 맞지 않습니다.";
+  $("download").href = link; $("password").value = ""; $("gate").hidden = true; $("inside").hidden = false;
+};
+run(async () => {
+  const handle = await done((await store("readonly")).get("folder"));
+  if (!handle) return;
+  $("again").hidden = false;
+  $("again").onclick = () => run(async () => { if (await handle.requestPermission({mode: "readwrite"}) === "granted") await open(handle); });
+});
+</script>
+</body>
+</html>

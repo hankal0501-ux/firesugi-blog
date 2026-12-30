@@ -322,19 +322,26 @@ function board(next = kind) {
 $("write").onclick = () => { $("posts").prepend(writeForm()); $("write").hidden = true; };
 
 // 접속 암호가 맞는지만 확인한다. 파일은 파일 암호로만 풀린다
-$("gate").onsubmit = async event => {
-  event.preventDefault();
+// 한 번 들어오면 24시간 동안은 이 브라우저에서 다시 묻지 않는다
+const KEPT = "autoquote-login", DAY = 24 * 60 * 60 * 1000;
+const keep = (password, until) => { try { localStorage.setItem(KEPT, JSON.stringify({password, until})); } catch {} };
+const forget = () => { try { localStorage.removeItem(KEPT); } catch {} };
+const kept = () => { try { return JSON.parse(localStorage.getItem(KEPT)); } catch { return null; } };
+
+async function enter(password, until) {
   $("enter").disabled = true; $("msg").textContent = "확인 중…";
   try {
     const gate = await get("gate.json", "json");
-    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode($("password").value), "PBKDF2", false, ["deriveBits"]);
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
     const key = new Uint8Array(await crypto.subtle.deriveBits({name: "PBKDF2", hash: "SHA-256", salt: bytes(gate.salt), iterations: gate.rounds}, base, 256));
     const check = bytes(gate.check);
-    if (!check.every((b, i) => b === key[i])) { $("msg").textContent = "접속 암호가 맞지 않습니다."; return; }
+    if (!check.every((b, i) => b === key[i])) { $("msg").textContent = "접속 암호가 맞지 않습니다."; forget(); return; }
+    $("msg").textContent = "";
+    keep(password, until);   // 처음 넣은 때부터 24시간. 다시 열어도 늘어나지 않는다
     info = await get("version.json", "json");
     $("ver").textContent = info.version; $("verDate").textContent = info.date;
     $("now").textContent = `버전 ${info.version} · ${info.date}${info.notes ? " · " + info.notes : ""}`;
-    pass = $("password").value;   // 「개발 요청」 저장소도 접속 암호로 확인한다
+    pass = password;   // 「개발 요청」 저장소도 접속 암호로 확인한다
     $("password").value = ""; $("gate").hidden = true; $("inside").hidden = false;
     posts = await get("posts.json", "json").catch(() => []);
     store = (await get("board.json", "json").catch(() => ({}))).url || "";
@@ -346,7 +353,11 @@ $("gate").onsubmit = async event => {
   } finally {
     $("enter").disabled = false;
   }
-};
+}
+$("gate").onsubmit = event => { event.preventDefault(); enter($("password").value, Date.now() + DAY); };
+const saved = kept();
+if (saved && saved.until > Date.now() && saved.until <= Date.now() + DAY) enter(saved.password, saved.until);
+else forget();
 
 $("download").onclick = () => {
   $("filePassword").value = ""; $("getMsg").textContent = ""; $("done").textContent = "";

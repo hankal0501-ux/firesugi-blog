@@ -1,7 +1,7 @@
 {
- "version": "3.10",
- "sha256": "0993ddba63ba6bdd1a75633850d4b45c1940b3f14ab601de954476597af8e180",
+ "version": "3.10.1",
+ "sha256": "179582163a2c5c50ee19ffa54586123eb48f4fb034c0b6f7930f32bdda31c144",
  "date": "2026-12-31",
- "notes": "좌하·우상 같은 위치 말은 오타 검사에서 뺌",
- "manifest": "689a0c7318985d51a4245d6dd0e5df9a87d759c0ea23869e1d492612f1791b87"
+ "notes": "말 고침 규칙 반영",
+ "manifest": "e169dd0be6ed0858a81aa62ac2021ca58e91c3bf10691d339504c9af18559881"
 }

@@ -28,8 +28,56 @@
       "created_at": "2026-12-10 07:44:54"
     }
   ],
-  "last_updated": "2026-12-30 03:14:45",
+  "last_updated": "2026-12-31 03:24:42",
   "coffee": [
+    {
+      "source_site": "뉴스파고",
+      "title": "세종시 “고향사랑기부제 참여하고 커피쿠폰 받으세요.”",
+      "category": "커피",
+      "region": "국내",
+      "brand": null,
+      "prize": null,
+      "prize_class": "coupon",
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTV93T2hWZkRwS2QxRTlUQjJESlFqMWMtRElKajkzekVJRmYtZUxjM2VmaUh1Nk9ZZ1VwdWZQSk5NNWhENmU4S0pka1JacGQ0eG1xaEl6eThEbzRJMFFWdXNRdnlOV0MteEhlY0FMMERCNm8ydWhFb2hsVzc5OGtMNTIzeG1MVVRYdmV5N0tlXzVSbTZHZ3ZyMFZlX1ZpT2IyblEwWG9DNzVMa1duU0duMDdyQS1VbDBTS3pvWmJoVVEza2lMbDdkTGVDRQ?oc=5",
+      "created_at": "2026-12-30 01:14:00"
+    },
+    {
+      "source_site": "뉴스락",
+      "title": "이디야커피, KBL 농구영신 참여…디카페인 커피·스낵 증정",
+      "category": "커피",
+      "region": "국내",
+      "brand": "이디야",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oUW9RaWFLamx5X29STWVTcWVxRi1YUzFPVllFZm1GNHFCT3FKZnIwRDktSC1HUUFmdERBVU9ERnltTFU1TFhSSDFuallCM2xzWVU5a0hLSWptUTFrZ2NNTUZVTHhxMDRRYk12dQ?oc=5",
+      "created_at": "2026-12-31 02:03:45"
+    },
+    {
+      "source_site": "이코노미사이언스",
+      "title": "이디야커피, 프로농구 연말 축제 참여…팬들과 새해맞이 현장 이벤트",
+      "category": "커피",
+      "region": "국내",
+      "brand": "이디야",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kbm9RUFlfWWt2QUFxY2UwbDl3RmVUYWJRSnJJOVBwRnVYOUtMSjRxZUZsQ1FyZmFzN3JoQWpiSG9zQVd0RjVCbjlnU3lUYjM5eU9rVWk0dlBpUE1zSVNELVFuZ2o5Y3RBVVdOU1A3VQ?oc=5",
+      "created_at": "2026-12-31 01:54:46"
+    },
+    {
+      "source_site": "직썰",
+      "title": "이디야커피, KBL ‘농구영신’ 참여···연말 농구 팬 대상 이벤트",
+      "category": "커피",
+      "region": "국내",
+      "brand": "이디야",
+      "prize": null,
+      "prize_class": null,
+      "period": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NWmoxcC0wNVVNRW4zSXJiVFhSM0lrbzVIQWJOcTJ3ZXd6VDF0OUxhbERXdDd4QnlTZkh1OEJwa0U5bUY5RHdPNTVsekdFd05UX0tTOEdscUw2bzR4a3BZTFU0ZnJEblJW0gFsQVVfeXFMT19MUHhqdFJUMzFSRDRtRWM2anpYMk5zRFQ3TXRobGFJQzZCMWtCZ3pfVnVtLXhLdXlYdGhGWXYydk1EWGE2aTdldkVCblVyWVQ2S0JWbFQ5UERJS3lNZ2FRclRuaDdKZHl0ejZO?oc=5",
+      "created_at": "2026-12-31 00:28:15"
+    },
     {
       "source_site": "매일경제",
       "title": "새해 코스피 오를까, 내릴까 … 증시 예측하고 커피쿠폰 받으세요",
@@ -235,18 +283,6 @@
       "created_at": "2026-12-07 20:00:00"
     },
     {
-      "source_site": "거제타임즈",
-      "title": "에너지 아끼는 탄소중립포인트 가입하면 커피쿠폰…거제 선착순 200명",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": null,
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2aWtIcTZ1UnVwRnd5dE1MN01PM1IwQlEwZjdMNkUzemVfcEM2Q3F5N1QzQ05zeFZpRnZ4TklocDV5R3RReWJnODZhMUtfenJMWU5hZGFzazNlb2RJN1BCYk54d19ncGxuSGNzcVJscw?oc=5",
-      "created_at": "2026-11-30 08:00:00"
-    },
-    {
       "source_site": "머니투데이",
       "title": "\"커피 사면 공짜인데 2만원?\"…스벅 헬로키티컵에 줄서기 대행까지",
       "category": "커피",
@@ -305,18 +341,6 @@
       "period": null,
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40ZjF6a3Q5VE0wWHNxWjl4ZkNhYTZEMzlpN1FibU51cHVTemZZNGZfSjJrN0tBQ0JCcGlqXzhtcVk1V3FYaWFDYWthWm90Si1FRXZoS2w0cXVXZnpEWF81TzhCc29tRExaRHNCa1p3?oc=5",
       "created_at": "2026-12-01 08:50:59"
-    },
-    {
-      "source_site": "Korea IT Times",
-      "title": "신한은행, SOL트래블 체크카드 연말 이벤트 진행… 포인트·커피 쿠폰 증정",
-      "category": "커피",
-      "region": "국내",
-      "brand": null,
-      "prize": "커피 쿠폰",
-      "prize_class": "coupon",
-      "period": null,
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VTFFwZFdhdUpwcHpKdUlOQThRTXlKNXliSmt2b3A1YVN0WkdpZzNrSEpSTk1ObWpkdFRmX2gxblZWMFBLV2lFMFc5Nkg2UFI5RF8tUXBBRGt4UnF1YlQ1MGF5NXQ5eVJpS21LT3VrNA?oc=5",
-      "created_at": "2026-12-01 01:02:50"
     },
     {
       "source_site": "금강일보",

@@ -1,7 +1,7 @@
 {
- "version": "3.10.50",
- "sha256": "03b351f7eb83fdd5a50b955510a1130445d90f2efbbfe0df33326ccec785b103",
+ "version": "3.10.51",
+ "sha256": "46cd660cd076970e1b0014991cf893013af674347abd716a8bc138ff58137229",
  "date": "2026-12-31",
- "notes": "잘못 승인된 말 4개 삭제, 줄이는 말 규칙 오류 수정, 임시 저장, 방화문 법규, 요청 삭제 단추",
- "manifest": "b697c8ab5866c8f4b9419d1b56d3304690eebd0636b59f0ade092026e7d9486d"
+ "notes": "말 고침 규칙 반영",
+ "manifest": "6d8746581c124caa0cde7624fc10523a8ea570b6d6fc13e4ef81316e1506de4c"
 }

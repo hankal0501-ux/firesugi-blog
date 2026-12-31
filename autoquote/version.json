@@ -1,7 +1,7 @@
 {
- "version": "3.10.20",
- "sha256": "36366f0c010ab8ddc066a9af2f26c21258030e0e01a3f1043a20f60788514306",
+ "version": "3.10.22",
+ "sha256": "2d78b283fc2e7ead99b0b8657972be89ea7e7300f5776e4a1f13d9bd899e745d",
  "date": "2026-12-31",
- "notes": "호스릴 CO2 등 가스설비 판정, 점검표 X 연노랑 표시, 지난 사례 안내 삭제, ZIP만 목록·번호순, 갱신 관리 이름, 제목줄 통일",
- "manifest": "e111f8d75ed1fdefdfc7b2bd7281ce4519a5f5c74b4fe3fb4741191a138ea9d5"
+ "notes": "지적서-코드표 보기 추가, 불량 X 파란색 강조",
+ "manifest": "b93832304b41ff84764a827cb9e8aafd66caeb66ede0fd49e7f8ce617ffa35bd"
 }

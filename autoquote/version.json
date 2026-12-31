@@ -1,7 +1,7 @@
 {
- "version": "3.10.3",
- "sha256": "f36d4072ea94dcbbba6e5b462f784edf9d723d7ccd3180a02192eb9dd17a66cd",
+ "version": "3.10.7",
+ "sha256": "ffd466aab50076b86c6e44bcd398190de3816f4e4bb6e083c9f69339e25ed19e",
  "date": "2026-12-31",
- "notes": "건축물대장 읽어 채우기, 점검인력 명단 선택, 소화기 합계·동 삭제, 표지 점검일 맞춤, 임시저장",
- "manifest": "ecc40367536536f84d17f4e2d516a8401d0cf27c2fc373ce87e2c2613718dce7"
+ "notes": "갱신 자동·수동 선택, 이전 버전으로 되돌리기·건너뛰기, 지난 지적서 PC 저장, 목록에 날짜 표시",
+ "manifest": "d83b7552b0e2f382a7cee6960b604948b194dfea6fdf7a81a439932c6736c1e2"
 }

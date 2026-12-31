@@ -1,7 +1,7 @@
 {
- "version": "3.10.7",
- "sha256": "ffd466aab50076b86c6e44bcd398190de3816f4e4bb6e083c9f69339e25ed19e",
+ "version": "3.10.20",
+ "sha256": "36366f0c010ab8ddc066a9af2f26c21258030e0e01a3f1043a20f60788514306",
  "date": "2026-12-31",
- "notes": "갱신 자동·수동 선택, 이전 버전으로 되돌리기·건너뛰기, 지난 지적서 PC 저장, 목록에 날짜 표시",
- "manifest": "d83b7552b0e2f382a7cee6960b604948b194dfea6fdf7a81a439932c6736c1e2"
+ "notes": "호스릴 CO2 등 가스설비 판정, 점검표 X 연노랑 표시, 지난 사례 안내 삭제, ZIP만 목록·번호순, 갱신 관리 이름, 제목줄 통일",
+ "manifest": "e111f8d75ed1fdefdfc7b2bd7281ce4519a5f5c74b4fe3fb4741191a138ea9d5"
 }

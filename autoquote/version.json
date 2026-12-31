@@ -1,7 +1,7 @@
 {
- "version": "3.10.51",
- "sha256": "46cd660cd076970e1b0014991cf893013af674347abd716a8bc138ff58137229",
+ "version": "3.10.52",
+ "sha256": "1a616dedca0b3c0a1752475a0d3913e3296ffc69802b6daf587e95299ddee6f2",
  "date": "2026-12-31",
  "notes": "말 고침 규칙 반영",
- "manifest": "6d8746581c124caa0cde7624fc10523a8ea570b6d6fc13e4ef81316e1506de4c"
+ "manifest": "a8ee2ce2090010476fc0d8f74238897616833d398acabc912ee6f3e6a68b88b2"
 }

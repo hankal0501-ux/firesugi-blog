@@ -1,7 +1,7 @@
 {
- "version": "3.10.58",
- "sha256": "782354e966d454e83a40b0a7cebf8c3bfc7f029394555591395b11b0d5ebd042",
- "date": "2026-12-31",
- "notes": "말 고침 규칙 반영",
- "manifest": "719f5c5b2a8cef961a657e1df3fc64ac248bf3074a7400f20f2f266d8bd3d5e4"
+ "version": "3.10.64",
+ "sha256": "b207e8279618693e78c33bdbf05937d849f06e76671f5eb8991c2dc716c88934",
+ "date": "2027-01-01",
+ "notes": "현장 말을 확정 사례로 해석(같은 말은 바로, 비슷한 말은 AI가 의역), 고쳐 저장한 줄 학습, 문장 해석 무료 라우터",
+ "manifest": "62175e9259821f0b9d68f0ff081b725aba98c36dc02a23fc01a2b61c88efdacc"
 }

@@ -1,7 +1,7 @@
 {
- "version": "3.10.52",
- "sha256": "1a616dedca0b3c0a1752475a0d3913e3296ffc69802b6daf587e95299ddee6f2",
+ "version": "3.10.54",
+ "sha256": "8846a0a48115b12c5e8640de168de1b3218989babdadaaae58cf8ef8ad3b1b50",
  "date": "2026-12-31",
- "notes": "말 고침 규칙 반영",
- "manifest": "a8ee2ce2090010476fc0d8f74238897616833d398acabc912ee6f3e6a68b88b2"
+ "notes": "출력 지적서 검정·「조치 요함」 제외, 담당자 자동, AI 점검 빠르게, 삭제 즉시 반영",
+ "manifest": "00e1c83ad4502c2650f5473fca913922a48900775bfd67a51d6f2b4b5ec4b5f0"
 }

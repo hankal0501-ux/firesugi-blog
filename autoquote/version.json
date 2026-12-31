@@ -1,7 +1,7 @@
 {
- "version": "3.10.22",
- "sha256": "2d78b283fc2e7ead99b0b8657972be89ea7e7300f5776e4a1f13d9bd899e745d",
+ "version": "3.10.25",
+ "sha256": "68511138433eac74175ac5cfc566b9a7f946962cbf0f6f98134cd4bab46b5959",
  "date": "2026-12-31",
- "notes": "지적서-코드표 보기 추가, 불량 X 파란색 강조",
- "manifest": "b93832304b41ff84764a827cb9e8aafd66caeb66ede0fd49e7f8ce617ffa35bd"
+ "notes": "AI 문장 해석 추가, 한 번에 수정 요청, 지난 자료 오타 자동 수정, 최초양식 숨김",
+ "manifest": "c35a475e360c1ff15a6d7318ca13d85e681b773ba1f3fcda1ce11eee4da2e457"
 }

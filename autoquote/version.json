@@ -1,7 +1,7 @@
 {
- "version": "3.10.64",
- "sha256": "b207e8279618693e78c33bdbf05937d849f06e76671f5eb8991c2dc716c88934",
+ "version": "3.10.65",
+ "sha256": "e49ec68b3cd17bf8802139b59948a63bc597ffed9b0cab2c31924e8e21885855",
  "date": "2027-01-01",
- "notes": "현장 말을 확정 사례로 해석(같은 말은 바로, 비슷한 말은 AI가 의역), 고쳐 저장한 줄 학습, 문장 해석 무료 라우터",
- "manifest": "62175e9259821f0b9d68f0ff081b725aba98c36dc02a23fc01a2b61c88efdacc"
+ "notes": "화면 디자인 새 단장(제품 이름 제목줄, 네 화면 통일)",
+ "manifest": "23d356af753e7065367e487facbba40e130dfa6cb5f5cec55e25f6a0c6b40212"
 }

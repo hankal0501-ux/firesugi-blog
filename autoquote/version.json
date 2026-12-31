@@ -1,7 +1,7 @@
 {
- "version": "3.10.25",
- "sha256": "68511138433eac74175ac5cfc566b9a7f946962cbf0f6f98134cd4bab46b5959",
+ "version": "3.10.37",
+ "sha256": "1670cacb7830d34d3dac9108de3f1f496b6b2d7897bc9784b20caa61f636a900",
  "date": "2026-12-31",
- "notes": "AI 문장 해석 추가, 한 번에 수정 요청, 지난 자료 오타 자동 수정, 최초양식 숨김",
- "manifest": "c35a475e360c1ff15a6d7318ca13d85e681b773ba1f3fcda1ce11eee4da2e457"
+ "notes": "AI 점검(정식 문장 다듬기·자동 반영·되돌리기), 수량 표기 「폐기요함 (5)」, 위치 문법 검사, 제목줄 정리, 「원래 글이 맞음」 기억",
+ "manifest": "55de54b6b279179fb38f24078efc8d4253df1570549798c401fbfbc22a7ea3fa"
 }

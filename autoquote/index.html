@@ -367,8 +367,8 @@ start();
 $("download").onclick = () => {
   $("filePassword").value = ""; $("getMsg").textContent = ""; $("done").textContent = "";
   // 저장소가 기록을 받을 수 있을 때만 이름·메일을 묻는다
-  $("who").hidden = !canSecret; $("userName").required = $("userMail").required = canSecret;
-  $("ask").showModal(); $(canSecret ? "userName" : "filePassword").focus();
+  $("who").hidden = !store; $("userName").required = $("userMail").required = !!store;
+  $("ask").showModal(); $(store ? "userName" : "filePassword").focus();
 };
 $("cancel").onclick = () => $("ask").close();
 
@@ -382,7 +382,7 @@ $("get").onsubmit = async event => {
     Object.assign(document.createElement("a"), {href: url, download: `자동보고서_점검표 및 견적내기_${info.version}.zip`}).click();
     $("filePassword").value = ""; $("getMsg").textContent = ""; $("ask").close();
     $("done").textContent = "내려받기를 시작했습니다. 다운로드 폴더를 확인하세요.";
-    if (canSecret) call("down", {name: $("userName").value, mail: $("userMail").value, version: info.version})
+    if (store) call("down", {name: $("userName").value, mail: $("userMail").value, version: info.version})
       .catch(() => { $("done").textContent += " (받은 사람 기록은 남기지 못했습니다.)"; });
   } catch (error) {
     $("getMsg").textContent = error.message;

@@ -62,12 +62,8 @@
 </head>
 <body>
 <h1>자동보고서_점검표 및 견적내기</h1>
-<form id="gate" class="card">
-  <h2>접속 암호를 넣어 주세요</h2>
-  <p><input id="password" type="password" autocomplete="current-password" aria-label="접속 암호" required> <button id="enter">입장</button></p>
-  <p id="msg" class="bad" role="status"></p>
-</form>
-<div id="inside" hidden>
+<p id="msg" class="bad" role="status"></p>
+<div id="inside">
   <section id="top" class="card">
     <h2>프로그램 내려받기</h2>
       <p id="now" class="dim"></p>
@@ -299,7 +295,7 @@ function board(next = kind) {
   const kinds = ["안내", "내려받기", "사용법", "버전·기능"];
   const all = [...kinds, ...new Set(posts.map(p => p.kind).filter(k => !kinds.includes(k))), ASK, ...(canSecret ? [USERS] : [])];
   $("menu").replaceChildren(...all.map(k => {
-    const b = el("button", ""), count = k === USERS ? undefined : k === ASK ? requests?.length : posts.filter(p => p.kind === k).length;
+    const b = el("button", ""), count = k === USERS || (k === ASK && !requests) ? undefined : k === ASK ? requests?.length : posts.filter(p => p.kind === k).length;
     b.type = "button"; b.setAttribute("aria-pressed", k === kind); b.onclick = () => board(k);
     b.append(el("span", names[k] || k));
     if (count !== undefined) b.append(el("i", count));
@@ -309,6 +305,7 @@ function board(next = kind) {
   $("write").hidden = kind !== ASK || !store;
   if (kind === USERS) { $("posts").replaceChildren(usersBox()); return; }
   if (kind === ASK) {
+    if (store && !pass) { $("write").hidden = true; $("posts").replaceChildren(passwordBox()); return; }
     const list = (requests || []).map(p => p.secret ? locked(p, `글쓴이 ${p.name} · ${p.date}`) : card(p, "기능요청", `글쓴이 ${p.name} · ${p.date}`));
     if (problem) list.unshift(el("article", problem, "bad"));
     else if (!list.length) list.push(el("article", "아직 올라온 요청이 없습니다. 「새 글쓰기」로 남겨 주세요.", "dim"));
@@ -321,43 +318,51 @@ function board(next = kind) {
 }
 $("write").onclick = () => { $("posts").prepend(writeForm()); $("write").hidden = true; };
 
-// 접속 암호가 맞는지만 확인한다. 파일은 파일 암호로만 풀린다
-// 한 번 들어오면 24시간 동안은 이 브라우저에서 다시 묻지 않는다
+// 페이지는 누구나 바로 들어온다. 접속 암호는 「개발 요청」 저장소를 쓸 때만 묻는다(파일은 파일 암호로 풀린다)
+// 한 번 넣으면 24시간 동안은 이 브라우저에서 다시 묻지 않는다
 const KEPT = "autoquote-login", DAY = 24 * 60 * 60 * 1000;
 const keep = (password, until) => { try { localStorage.setItem(KEPT, JSON.stringify({password, until})); } catch {} };
 const forget = () => { try { localStorage.removeItem(KEPT); } catch {} };
 const kept = () => { try { return JSON.parse(localStorage.getItem(KEPT)); } catch { return null; } };
 
-async function enter(password, until) {
-  $("enter").disabled = true; $("msg").textContent = "확인 중…";
+function passwordBox() {
+  const box = el("article"), form = el("form", "", "lock"), ok = el("button", "열기"), state = el("span", "", "bad");
+  const pw = Object.assign(el("input"), {type: "password", required: true, placeholder: "접속 암호", autocomplete: "current-password"});
+  pw.setAttribute("aria-label", "접속 암호");
+  form.append(pw, ok, state);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    ok.disabled = true; state.textContent = "확인 중…";
+    pass = pw.value;
+    await loadRequests();
+    if (requests) { keep(pass, Date.now() + DAY); board(); }
+    else { pass = ""; state.textContent = problem; ok.disabled = false; }
+  };
+  box.append(el("div", "개발 요청 게시판은 직원용입니다. 접속 암호를 넣어 주세요.", "dim"), form);
+  return box;
+}
+
+async function start() {
   try {
-    const gate = await get("gate.json", "json");
-    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
-    const key = new Uint8Array(await crypto.subtle.deriveBits({name: "PBKDF2", hash: "SHA-256", salt: bytes(gate.salt), iterations: gate.rounds}, base, 256));
-    const check = bytes(gate.check);
-    if (!check.every((b, i) => b === key[i])) { $("msg").textContent = "접속 암호가 맞지 않습니다."; forget(); return; }
-    $("msg").textContent = "";
-    keep(password, until);   // 처음 넣은 때부터 24시간. 다시 열어도 늘어나지 않는다
     info = await get("version.json", "json");
     $("ver").textContent = info.version; $("verDate").textContent = info.date;
     $("now").textContent = `버전 ${info.version} · ${info.date}${info.notes ? " · " + info.notes : ""}`;
-    pass = password;   // 「개발 요청」 저장소도 접속 암호로 확인한다
-    $("password").value = ""; $("gate").hidden = true; $("inside").hidden = false;
     posts = await get("posts.json", "json").catch(() => []);
     store = (await get("board.json", "json").catch(() => ({}))).url || "";
     board();
     $("side").style.setProperty("--top", $("top").offsetHeight + 8 + "px");
-    loadRequests().then(() => board());
+    const saved = kept();
+    if (saved && saved.until > Date.now() && saved.until <= Date.now() + DAY) {
+      pass = saved.password;
+      await loadRequests();
+      if (!requests) { pass = ""; forget(); }
+      board();
+    } else forget();
   } catch (error) {
     $("msg").textContent = error.message;
-  } finally {
-    $("enter").disabled = false;
   }
 }
-$("gate").onsubmit = event => { event.preventDefault(); enter($("password").value, Date.now() + DAY); };
-const saved = kept();
-if (saved && saved.until > Date.now() && saved.until <= Date.now() + DAY) enter(saved.password, saved.until);
-else forget();
+start();
 
 $("download").onclick = () => {
   $("filePassword").value = ""; $("getMsg").textContent = ""; $("done").textContent = "";

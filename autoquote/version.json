@@ -1,7 +1,7 @@
 {
- "version": "3.10.75",
- "sha256": "4dfae39def2c61b6cf5713ee2ac14abc1d0fb4e992294e46c02c1e467f80c31d",
+ "version": "3.10.77",
+ "sha256": "a7ff7cb689a0129806649cf43caa756202cc2051b77f7ddbb687a4635e3e8210",
  "date": "2027-01-03",
- "notes": "말 고침 규칙 반영",
- "manifest": "64954cfea72bf1a55eb675f6dd06431b1dd1f8e4638bac3578edab4ea916a82c"
+ "notes": "PC 현황·한 번에 갱신, 로고 저장 표시, 디자인 선택(A·B·C), 화면 지우기, N 드라이브 신호등",
+ "manifest": "165e73cbe6a206828d95ffdeb8ac46905c8d28a35d93a6fd047f10a8a77da0da"
 }
